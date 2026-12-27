@@ -1,0 +1,16 @@
+src/pages/services/prompts/PromptTemplatesSection.vue
+  h_01f763ff387e6d 1-374
+src/pages/services/skills/SkillsSection.vue
+  h_01f763ff387e6d 1-507
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bb2fea5a9f0d2f01fbcccaa76169d97c617d2684",
+  "prompts": {},
+  "humans": {
+    "h_01f763ff387e6d": {
+      "author": "ssr <srshen@outlook.com>"
+    }
+  }
+}
