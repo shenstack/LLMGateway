@@ -3,6 +3,72 @@
 // 品牌色：与原侧边栏品牌蓝一致（rgba(47,111,237)）
 $brand: #2f6fed;
 
+// ========== 全局基础样式 ==========
+// 补齐基础重置：锁定文档层高度与滚动，滚动只发生在内部容器（.app-scroll 等），
+// 避免窗口最外层出现第二条滚动条（body 默认 margin 叠加 100vh 容器导致溢出）。
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  background: var(--app-bg);
+  color: var(--el-text-color-primary);
+  font-family: var(--el-font-family);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+}
+
+// ========== 滚动条美化 ==========
+// 透明轨道 + 细圆角半透明滑块，颜色跟随明暗主题；hover / 拖拽时加深反馈
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: color-mix(in srgb, var(--el-text-color-placeholder) 55%, transparent);
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: color-mix(in srgb, var(--el-text-color-placeholder) 85%, transparent);
+}
+
+::-webkit-scrollbar-thumb:active {
+  background-color: var(--el-text-color-placeholder);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+// 不支持 ::-webkit-scrollbar 的浏览器（如 Firefox）使用标准属性兜底
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--el-text-color-placeholder) 55%, transparent) transparent;
+  }
+}
+
 // Element Plus 主色阶梯（light-N = 混入 N% 白；dark-2 = 混入 20% 黑）
 :root {
   --el-color-primary: #{$brand};
