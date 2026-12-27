@@ -21,6 +21,7 @@ $brand: #2f6fed;
   --el-font-family: "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
   --app-bg: #f3f6fb;
   --app-surface: #ffffff;
+  --sidebar-bg: #eef3f8;
 }
 
 // 暗色主题（html.dark 由 Element Plus dark css-vars 驱动，这里补品牌阶梯与应用底色）
@@ -34,6 +35,7 @@ html.dark {
 
   --app-bg: #101418;
   --app-surface: #161b22;
+  --sidebar-bg: var(--app-bg);
 }
 
 // 应用级通用布局工具类

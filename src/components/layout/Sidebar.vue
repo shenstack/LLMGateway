@@ -96,7 +96,7 @@ function webLogout() {
         class="nav-item"
         :class="{ active: route.path === to || (to === '/' && route.path === '/') }"
       >
-        <span class="nav-icon"><Icon :size="17" /></span>
+        <span class="nav-icon"><component :is="Icon" :size="17" /></span>
         <span class="nav-label">
           <span class="nav-title">{{ label }}</span>
           <span v-if="subLabel" class="nav-sub">({{ subLabel }})</span>
@@ -153,15 +153,8 @@ function webLogout() {
   display: flex;
   flex-direction: column;
   padding: 12px 12px;
-  background: var(--sidebar-bg, #eef3f8);
+  background: var(--sidebar-bg);
   transition: background-color 0.25s ease;
-}
-
-:root {
-  --sidebar-bg: #eef3f8;
-}
-html.dark {
-  --sidebar-bg: var(--app-bg);
 }
 
 .brand-card {
