@@ -1,6 +1,5 @@
 import { defineConfig } from "vite";
-import react from "@vitejs/plugin-react";
-import tailwindcss from "@tailwindcss/vite";
+import vue from "@vitejs/plugin-vue";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -9,7 +8,7 @@ const shim = (name: string) => path.resolve(__dirname, "src/lib", name);
 
 // Web 管理面板构建：复用 ../src 全部页面与组件，仅把 Tauri API 替换为 HTTP 实现。
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  plugins: [vue()],
   publicDir: path.resolve(__dirname, "../public"),
   resolve: {
     alias: [
