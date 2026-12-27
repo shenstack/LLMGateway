@@ -60,7 +60,11 @@ function onKey(e: KeyboardEvent) {
 }
 
 onMounted(() => document.addEventListener("click", onDocClick));
-onBeforeUnmount(() => document.removeEventListener("click", onDocClick));
+onBeforeUnmount(() => {
+  document.removeEventListener("click", onDocClick);
+  // open=true 时卸载（切路由/关表单）：watch 回调不会再触发，需兜底移除 keydown
+  window.removeEventListener("keydown", onKey);
+});
 
 watch(open, (o) => {
   if (o) window.addEventListener("keydown", onKey);
