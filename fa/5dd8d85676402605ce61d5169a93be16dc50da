@@ -1,0 +1,16 @@
+src/components/layout/Sidebar.vue
+  h_01f763ff387e6d 99,156
+src/styles/theme.scss
+  h_01f763ff387e6d 24,38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fa5dd8d85676402605ce61d5169a93be16dc50da",
+  "prompts": {},
+  "humans": {
+    "h_01f763ff387e6d": {
+      "author": "ssr <srshen@outlook.com>"
+    }
+  }
+}
