@@ -1,0 +1,16 @@
+src-tauri/icons/android/values/ic_launcher_background.xml
+  h_01f763ff387e6d 3
+src-tauri/icons/icon.svg
+  h_01f763ff387e6d 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a37529ddd221f2b1471c483428dc3ccbb051e0ad",
+  "prompts": {},
+  "humans": {
+    "h_01f763ff387e6d": {
+      "author": "ssr <srshen@outlook.com>"
+    }
+  }
+}
