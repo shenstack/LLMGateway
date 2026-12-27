@@ -1,0 +1,56 @@
+src/pages/services/knowledge/KnowledgeSection.vue
+  h_01f763ff387e6d 1-174
+src/pages/services/knowledge/components/CreateKbModal.vue
+  h_01f763ff387e6d 1-176
+src/pages/services/knowledge/components/DocStatusIcon.vue
+  h_01f763ff387e6d 1-27
+src/pages/services/knowledge/components/ImportSourceModal.vue
+  h_01f763ff387e6d 1-334
+src/pages/services/knowledge/components/IndexStatusBadge.vue
+  h_01f763ff387e6d 1-27
+src/pages/services/knowledge/components/KbDetail.vue
+  h_01f763ff387e6d 1-166
+src/pages/services/knowledge/components/KbList.vue
+  h_01f763ff387e6d 1-316
+src/pages/services/knowledge/components/KbTagsBar.vue
+  h_01f763ff387e6d 1-91
+src/pages/services/knowledge/components/KnowledgeConnectionPanel.vue
+  h_01f763ff387e6d 1-429
+src/pages/services/knowledge/components/SourceIcon.vue
+  h_01f763ff387e6d 1-21
+src/pages/services/knowledge/components/SourceStatusBadge.vue
+  h_01f763ff387e6d 1-26
+src/pages/services/knowledge/components/kbFormat.ts
+  h_01f763ff387e6d 1-65
+src/pages/services/knowledge/components/kbTypes.ts
+  h_01f763ff387e6d 1-12
+src/pages/services/knowledge/components/tabs/AskConversation.vue
+  h_01f763ff387e6d 1-273
+src/pages/services/knowledge/components/tabs/AskTab.vue
+  h_01f763ff387e6d 1-682
+src/pages/services/knowledge/components/tabs/DocumentsTab.vue
+  h_01f763ff387e6d 1-556
+src/pages/services/knowledge/components/tabs/IndexTab.vue
+  h_01f763ff387e6d 1-313
+src/pages/services/knowledge/components/tabs/McpTab.vue
+  h_01f763ff387e6d 1-361
+src/pages/services/knowledge/components/tabs/SearchTab.vue
+  h_01f763ff387e6d 1-229
+src/pages/services/knowledge/components/tabs/SettingsTab.vue
+  h_01f763ff387e6d 1-619
+src/pages/services/knowledge/components/tabs/SourcesTab.vue
+  h_01f763ff387e6d 1-294
+src/pages/services/knowledge/components/useOcrModelOptions.ts
+  h_01f763ff387e6d 1-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8e08ff6807cd8327d739a3027175357b19201115",
+  "prompts": {},
+  "humans": {
+    "h_01f763ff387e6d": {
+      "author": "ssr <srshen@outlook.com>"
+    }
+  }
+}
