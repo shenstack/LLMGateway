@@ -1,0 +1,24 @@
+web/src/App.vue
+  h_01f763ff387e6d 1-64
+web/src/env.d.ts
+  h_01f763ff387e6d 1-6
+web/src/main.ts
+  h_01f763ff387e6d 1-12
+web/src/pages/ChangePasswordPage.vue
+  h_01f763ff387e6d 1-137
+web/src/pages/LoginPage.vue
+  h_01f763ff387e6d 1-149
+web/src/router/index.ts
+  h_01f763ff387e6d 1-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7dacf9f48bce4b5cacef6e44b3b7d7b893118703",
+  "prompts": {},
+  "humans": {
+    "h_01f763ff387e6d": {
+      "author": "ssr <srshen@outlook.com>"
+    }
+  }
+}
