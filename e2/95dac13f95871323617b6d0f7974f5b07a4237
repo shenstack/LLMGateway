@@ -1,0 +1,46 @@
+src/pages/services/mcp/McpSection.vue
+  h_01f763ff387e6d 1-707
+src/pages/services/wiki/WikiSection.vue
+  h_01f763ff387e6d 1-520
+src/pages/services/wiki/components/ChannelModelPicker.vue
+  h_01f763ff387e6d 1-276
+src/pages/services/wiki/components/CreateWikiProjectModal.vue
+  h_01f763ff387e6d 1-365
+src/pages/services/wiki/components/RebuildIndexConfirmDialog.vue
+  h_01f763ff387e6d 1-161
+src/pages/services/wiki/components/WikiExportDialog.vue
+  h_01f763ff387e6d 1-345
+src/pages/services/wiki/components/WikiGraphTab.vue
+  h_01f763ff387e6d 1-705
+src/pages/services/wiki/components/WikiImportDialog.vue
+  h_01f763ff387e6d 1-330
+src/pages/services/wiki/components/WikiMarkdown.vue
+  h_01f763ff387e6d 1-61
+src/pages/services/wiki/components/WikiOverview.vue
+  h_01f763ff387e6d 1-226
+src/pages/services/wiki/components/WikiPagesTab.vue
+  h_01f763ff387e6d 1-446
+src/pages/services/wiki/components/WikiProjectDetail.vue
+  h_01f763ff387e6d 1-470
+src/pages/services/wiki/components/WikiSearchTab.vue
+  h_01f763ff387e6d 1-349
+src/pages/services/wiki/components/WikiSettingsTab.vue
+  h_01f763ff387e6d 1-389
+src/pages/services/wiki/components/WikiSourcesTab.vue
+  h_01f763ff387e6d 1-716
+src/pages/services/wiki/components/WikiTagsBar.vue
+  h_01f763ff387e6d 1-223
+src/pages/services/wiki/components/wikiShared.ts
+  h_01f763ff387e6d 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e295dac13f95871323617b6d0f7974f5b07a4237",
+  "prompts": {},
+  "humans": {
+    "h_01f763ff387e6d": {
+      "author": "ssr <srshen@outlook.com>"
+    }
+  }
+}
