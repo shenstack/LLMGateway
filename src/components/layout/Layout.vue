@@ -8,7 +8,11 @@ const emit = defineEmits<{ "check-update": [] }>();
 <template>
   <div class="app-shell">
     <Sidebar :has-update="hasUpdate" @check-update="emit('check-update')" />
-    <main class="app-main"><router-view /></main>
+    <main class="app-main">
+      <div class="app-scroll" data-wali-scroll>
+        <router-view />
+      </div>
+    </main>
   </div>
 </template>
 
@@ -16,16 +20,18 @@ const emit = defineEmits<{ "check-update": [] }>();
 .app-shell {
   display: flex;
   height: 100vh;
-  background: var(--app-bg);
-  transition: background-color 0.25s ease;
-}
-.app-sidebar {
-  width: 264px;
-  flex-shrink: 0;
+  overflow: hidden;
+  background: transparent;
+  color: var(--el-text-color-primary);
 }
 .app-main {
   flex: 1;
   min-width: 0;
+  overflow: hidden;
+}
+.app-scroll {
+  height: 100%;
   overflow-y: auto;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
 }
 </style>
