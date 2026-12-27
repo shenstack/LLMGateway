@@ -346,7 +346,7 @@ function backFromScan() {
   max-height: 92vh;
   overflow: auto;
   background: var(--app-surface);
-  border-radius: 28px;
+  border-radius: 14px;
 }
 .head {
   position: sticky;
@@ -387,7 +387,7 @@ function backFromScan() {
   display: flex;
   align-items: flex-start;
   gap: 8px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid;
   padding: 12px 16px;
   font-size: 14px;
@@ -427,7 +427,7 @@ function backFromScan() {
   gap: 12px;
   text-align: left;
   cursor: pointer;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 16px;
@@ -440,7 +440,7 @@ function backFromScan() {
 .option-icon {
   display: flex;
   flex-shrink: 0;
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--el-color-primary-light-9);
   padding: 10px;
   color: var(--el-color-primary);
@@ -465,7 +465,7 @@ function backFromScan() {
 
 // 说明卡
 .info-card {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 16px;
@@ -500,7 +500,7 @@ function backFromScan() {
   justify-content: center;
   gap: 8px;
   border: none;
-  border-radius: 14px;
+  border-radius: 8px;
   padding: 10px 16px;
   font-size: 14px;
   cursor: pointer;
@@ -561,7 +561,7 @@ function backFromScan() {
   &:hover { text-decoration: underline; }
 }
 .source-card {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   transition: border-color 0.2s ease, background-color 0.2s ease;

@@ -701,7 +701,7 @@ const allQuotaPendingOrUnavailable = () =>
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid;
   padding: 12px 16px;
   font-size: 14px;
@@ -752,7 +752,7 @@ const allQuotaPendingOrUnavailable = () =>
   display: flex;
   align-items: center;
   border: 1px solid var(--el-border-color);
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--app-surface);
   padding: 4px;
 }
@@ -776,7 +776,7 @@ const allQuotaPendingOrUnavailable = () =>
 .risk {
   display: flex;
   gap: 8px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-color-danger-light-5);
   background: var(--el-color-danger-light-9);
   padding: 12px 16px;
@@ -808,7 +808,7 @@ const allQuotaPendingOrUnavailable = () =>
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  border-radius: 24px;
+  border-radius: 12px;
   border: 1px dashed var(--el-border-color);
   background: var(--el-fill-color-lighter);
   padding: 24px;
@@ -820,7 +820,7 @@ const allQuotaPendingOrUnavailable = () =>
   width: 48px;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--el-color-success-light-9);
   font-size: 20px;
   font-weight: 700;

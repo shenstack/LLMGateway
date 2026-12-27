@@ -164,7 +164,7 @@ onBeforeUnmount(() => {
   align-items: center;
   gap: 6px;
   white-space: nowrap;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid transparent;
   background: none;
   padding: 8px 12px;
@@ -181,7 +181,7 @@ onBeforeUnmount(() => {
     border-color: var(--el-color-primary-light-8);
     background: var(--app-surface);
     color: var(--el-text-color-primary);
-    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.05);
+    box-shadow: var(--app-card-shadow);
   }
 }
 .beta-badge {

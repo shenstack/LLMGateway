@@ -123,7 +123,7 @@ function resultClass(status: string): string {
   width: 100%;
   max-height: 85vh;
   overflow: auto;
-  border-radius: 28px;
+  border-radius: 14px;
   background: var(--app-surface);
   padding: 24px;
   &.sm { max-width: 448px; }
@@ -163,7 +163,7 @@ function resultClass(status: string): string {
   align-items: center;
   gap: 12px;
   margin-top: 16px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 16px;
@@ -185,7 +185,7 @@ function resultClass(status: string): string {
   margin-top: 16px;
 }
 .no-results {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px dashed var(--el-border-color);
   background: var(--el-fill-color-lighter);
   padding: 20px 16px;
@@ -194,7 +194,7 @@ function resultClass(status: string): string {
   color: var(--el-text-color-secondary);
 }
 .result-item {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid;
   padding: 12px 16px;
   &.r-pass {

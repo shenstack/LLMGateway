@@ -97,10 +97,10 @@ const unavailableCount = () => models.value.filter((m) => m.unavailable).length;
 .panel {
   width: 100%;
   max-width: 512px;
-  border-radius: 24px;
+  border-radius: 14px;
   background: var(--app-surface);
   padding: 24px;
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+  box-shadow: var(--app-pop-shadow);
 }
 .head {
   display: flex;
@@ -130,7 +130,7 @@ const unavailableCount = () => models.value.filter((m) => m.unavailable).length;
 }
 .body {
   margin-top: 20px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-light);
   padding: 16px;

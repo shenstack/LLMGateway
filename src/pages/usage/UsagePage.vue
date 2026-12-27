@@ -744,21 +744,22 @@ function tabStyle(id: string) {
 .protocol-card {
   position: relative;
   overflow: hidden;
-  border-radius: 20px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
-  padding: 20px;
+  padding: 16px;
+  box-shadow: var(--app-card-shadow);
   text-align: left;
   cursor: pointer;
   transition: all 0.2s ease;
   &:hover:not(.active) {
     border-color: var(--el-border-color);
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
   }
   &.active {
     border-color: var(--accent-text);
     background: var(--accent-soft);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
   }
 }
 .accent-bar {
@@ -782,7 +783,7 @@ function tabStyle(id: string) {
   width: 40px;
   align-items: center;
   justify-content: center;
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--el-fill-color-light);
   color: var(--el-text-color-secondary);
   .active & {
@@ -834,9 +835,11 @@ function tabStyle(id: string) {
   @media (min-width: 1280px) { grid-template-columns: 1.1fr 0.9fr; }
 }
 .card {
-  border-radius: 24px;
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 20px;
+  box-shadow: var(--app-card-shadow);
 }
 .card + .card { margin-top: 0; }
 .card-title {
@@ -877,7 +880,7 @@ function tabStyle(id: string) {
 .card .card-title-row + .test-info { margin-top: 16px; }
 .baseurl-box {
   margin-top: 16px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: linear-gradient(135deg, var(--el-fill-color-lighter), var(--app-surface));
   padding: 16px;
@@ -914,7 +917,7 @@ function tabStyle(id: string) {
 }
 .endpoint-box {
   margin-top: 12px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 16px;
@@ -941,7 +944,7 @@ function tabStyle(id: string) {
   align-items: center;
   justify-content: center;
   border: 1px solid var(--el-border-color-lighter);
-  border-radius: 10px;
+  border-radius: 8px;
   background: transparent;
   padding: 10px 12px;
   cursor: pointer;
@@ -961,7 +964,7 @@ function tabStyle(id: string) {
   @media (min-width: 768px) { grid-template-columns: 1fr 1fr; }
 }
 .select-box {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 16px;
@@ -988,7 +991,7 @@ function tabStyle(id: string) {
 // 连接测试
 .test-info {
   margin-top: 16px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 14px;
@@ -1028,7 +1031,7 @@ function tabStyle(id: string) {
   align-items: center;
   justify-content: center;
   margin-top: 16px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px dashed var(--el-border-color);
   padding: 48px 0;
   text-align: center;
@@ -1047,7 +1050,7 @@ function tabStyle(id: string) {
 .running-icon { color: var(--el-color-primary); }
 .test-result {
   margin-top: 16px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid;
   padding: 16px;
   &.ok {
@@ -1107,7 +1110,7 @@ function tabStyle(id: string) {
   flex-shrink: 0;
   align-items: center;
   gap: 6px;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 8px 14px;
@@ -1129,7 +1132,7 @@ function tabStyle(id: string) {
 }
 .code-window {
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid #334155;
   background: #111827;
 }

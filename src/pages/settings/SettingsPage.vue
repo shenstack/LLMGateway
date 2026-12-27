@@ -951,8 +951,10 @@ const SEVERITY_CLASS_MAP: Record<string, string> = {
 // 卡片容器
 .settings-card {
   background: var(--app-surface);
-  border-radius: 24px;
-  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color-lighter);
+  padding: 20px;
+  box-shadow: var(--app-card-shadow);
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -964,14 +966,14 @@ const SEVERITY_CLASS_MAP: Record<string, string> = {
 }
 .card-icon {
   display: flex;
-  border-radius: 16px;
+  border-radius: 10px;
   background: var(--el-fill-color-light);
-  padding: 12px;
+  padding: 10px;
   color: var(--el-color-primary);
 }
 .card-title {
   margin: 0;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--el-text-color-primary);
 }
@@ -987,9 +989,9 @@ const SEVERITY_CLASS_MAP: Record<string, string> = {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  border-radius: 16px;
+  border-radius: 10px;
   background: var(--el-fill-color-lighter);
-  padding: 16px;
+  padding: 12px 16px;
   cursor: pointer;
   &.tall { align-items: flex-start; }
 }
@@ -1240,7 +1242,7 @@ const SEVERITY_CLASS_MAP: Record<string, string> = {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--el-fill-color-lighter);
   padding: 16px;
 }

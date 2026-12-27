@@ -135,7 +135,7 @@ function countOf(connectorId: string): number {
   display: flex;
   flex-direction: column;
   align-items: center;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px dashed var(--el-border-color);
   background: var(--app-surface);
   padding: 40px 24px;

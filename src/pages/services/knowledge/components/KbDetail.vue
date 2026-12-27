@@ -93,7 +93,7 @@ const tabs: { key: KbTab; label: string; icon: Component }[] = [
   flex-direction: column;
   gap: 16px;
   margin: 0 -4px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: color-mix(in srgb, var(--app-surface) 95%, transparent);
   padding: 12px 16px;

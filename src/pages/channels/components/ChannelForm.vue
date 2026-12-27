@@ -1252,7 +1252,7 @@ function onFormKeydown(e: Event | KeyboardEvent) {
   max-width: 672px;
   max-height: 92vh;
   overflow-y: auto;
-  border-radius: 28px;
+  border-radius: 14px;
   background: var(--app-surface);
 }
 .head {
@@ -1318,7 +1318,7 @@ function onFormKeydown(e: Event | KeyboardEvent) {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 8px;
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--el-fill-color);
   padding: 6px;
 }
@@ -1353,7 +1353,7 @@ function onFormKeydown(e: Event | KeyboardEvent) {
   display: flex;
   align-items: center;
   gap: 8px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px dashed var(--el-border-color);
   background: var(--el-fill-color-lighter);
   padding: 20px 16px;
@@ -1361,7 +1361,7 @@ function onFormKeydown(e: Event | KeyboardEvent) {
   color: var(--el-text-color-secondary);
 }
 .preset-error {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-color-danger-light-5);
   background: var(--el-color-danger-light-9);
   padding: 12px 16px;
@@ -1380,7 +1380,7 @@ function onFormKeydown(e: Event | KeyboardEvent) {
   display: flex;
   align-items: center;
   gap: 8px;
-  border-radius: 14px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 10px 14px;
@@ -1544,7 +1544,7 @@ function onFormKeydown(e: Event | KeyboardEvent) {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-color-danger-light-5);
   background: var(--el-color-danger-light-9);
   padding: 12px 16px;
@@ -1591,7 +1591,7 @@ function onFormKeydown(e: Event | KeyboardEvent) {
   display: flex;
   align-items: center;
   gap: 8px;
-  border-radius: 16px;
+  border-radius: 14px;
   background: #0f172a;
   padding: 10px 16px;
   font-size: 14px;

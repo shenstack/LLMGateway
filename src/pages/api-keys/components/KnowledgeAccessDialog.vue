@@ -115,10 +115,10 @@ function toggle(id: string, checked: boolean) {
   max-width: 512px;
   max-height: 90vh;
   overflow-y: auto;
-  border-radius: 16px;
+  border-radius: 14px;
   background: var(--app-surface);
   padding: 24px;
-  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--app-pop-shadow);
 }
 .head {
   display: flex;

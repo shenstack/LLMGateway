@@ -144,7 +144,7 @@ function choose(provider: ChannelProvider) {
   width: 100%;
   align-items: center;
   gap: 10px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color);
   background: var(--el-fill-color-lighter);
   padding: 12px 16px;
@@ -202,11 +202,11 @@ function choose(provider: ChannelProvider) {
   z-index: 50;
   max-height: 320px;
   overflow-y: auto;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 6px;
-  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.16);
+  box-shadow: var(--app-pop-shadow);
 }
 .group {
   &.bordered {

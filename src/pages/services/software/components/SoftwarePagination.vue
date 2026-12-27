@@ -65,7 +65,7 @@ function goItem(item: number | "…") {
   justify-content: space-between;
   gap: 12px;
   border: 1px solid var(--el-border-color-lighter);
-  border-radius: 16px;
+  border-radius: 12px;
   background: color-mix(in srgb, var(--app-surface) 60%, transparent);
   padding: 10px 16px;
   box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);

@@ -400,10 +400,12 @@ const availTone = computed(() =>
 
 // 顶部欢迎区
 .hero {
-  border-radius: 24px;
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
-  padding: 24px;
-  @media (min-width: 768px) { padding: 28px; }
+  padding: 20px;
+  box-shadow: var(--app-card-shadow);
+  @media (min-width: 768px) { padding: 24px; }
 }
 .hero-row {
   display: flex;
@@ -435,13 +437,13 @@ const availTone = computed(() =>
   display: flex;
   align-items: center;
   gap: 8px;
-  margin-top: 16px;
+  margin-top: 12px;
 }
 .hero-title {
   margin: 0;
-  font-size: 30px;
+  font-size: 24px;
   font-weight: 600;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
   color: var(--el-text-color-primary);
 }
 .help-btn {
@@ -462,17 +464,16 @@ const availTone = computed(() =>
   }
 }
 .hero-desc {
-  margin: 10px 0 0;
+  margin: 8px 0 0;
   font-size: 14px;
-  line-height: 24px;
+  line-height: 22px;
   color: var(--el-text-color-secondary);
-  @media (min-width: 768px) { font-size: 15px; }
 }
 .quick-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 20px;
+  margin-top: 16px;
 }
 .quick-btn {
   display: inline-flex;
@@ -502,7 +503,7 @@ const availTone = computed(() =>
   display: flex;
   align-items: center;
   gap: 10px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid;
   padding: 12px 16px;
   &.ok {
@@ -540,13 +541,15 @@ const availTone = computed(() =>
   @media (min-width: 1024px) { grid-template-columns: repeat(6, 1fr); }
 }
 .metric-card {
-  border-radius: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 16px;
+  box-shadow: var(--app-card-shadow);
 }
 .metric-icon-wrap {
   display: inline-flex;
-  border-radius: 12px;
+  border-radius: 10px;
   padding: 8px;
   &.t-blue { background: var(--el-color-primary-light-9); color: var(--el-color-primary); }
   &.t-amber { background: var(--el-color-warning-light-9); color: var(--el-color-warning); }
@@ -579,10 +582,10 @@ const availTone = computed(() =>
   align-items: center;
   column-gap: 24px;
   row-gap: 8px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: color-mix(in srgb, var(--app-surface) 60%, transparent);
-  padding: 12px 20px;
+  padding: 10px 16px;
   font-size: 12px;
   color: var(--el-text-color-secondary);
   b { font-weight: 600; color: var(--el-text-color-primary); }
@@ -607,7 +610,7 @@ const availTone = computed(() =>
 
 // 运维建议
 .advice {
-  border-radius: 20px;
+  border-radius: 12px;
   background: var(--app-surface);
   padding: 24px;
 }
@@ -637,7 +640,7 @@ const availTone = computed(() =>
   @media (min-width: 1280px) { grid-template-columns: repeat(4, 1fr); }
 }
 .advice-card {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 16px;
@@ -680,10 +683,10 @@ const availTone = computed(() =>
   max-height: 85vh;
   overflow-y: auto;
   margin: auto 0;
-  border-radius: 24px;
+  border-radius: 14px;
   background: var(--app-surface);
-  padding: 28px;
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+  padding: 24px;
+  box-shadow: var(--app-pop-shadow);
 }
 .help-close {
   position: absolute;
@@ -705,7 +708,7 @@ const availTone = computed(() =>
 }
 .help-head-icon {
   display: flex;
-  border-radius: 16px;
+  border-radius: 8px;
   border: 1px solid var(--el-color-primary-light-7);
   background: var(--el-color-primary-light-9);
   padding: 10px;
@@ -729,7 +732,7 @@ const availTone = computed(() =>
   margin-top: 20px;
 }
 .help-step {
-  border-radius: 16px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 16px;
@@ -808,7 +811,7 @@ const availTone = computed(() =>
 }
 .help-log-tip {
   margin-top: 20px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-color-success-light-5);
   background: var(--el-color-success-light-9);
   padding: 16px;
@@ -839,7 +842,7 @@ const availTone = computed(() =>
   align-items: center;
   justify-content: space-between;
   margin-top: 16px;
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--el-fill-color);
   padding: 12px 16px;
 }

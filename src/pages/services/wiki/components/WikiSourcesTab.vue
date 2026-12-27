@@ -381,7 +381,7 @@ function statusClass(status: string): string {
 
 <style scoped lang="scss">
 .surface {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }
@@ -417,7 +417,7 @@ function statusClass(status: string): string {
   cursor: pointer;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 2px dashed var(--el-border-color);
   background: var(--app-surface);
   padding: 32px 24px;
@@ -453,7 +453,7 @@ function statusClass(status: string): string {
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid transparent;
   padding: 16px;
   &.channel {
@@ -583,7 +583,7 @@ function statusClass(status: string): string {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  border-radius: 10px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color);
   background: var(--app-surface);
   padding: 8px 14px;

@@ -200,7 +200,7 @@ const emptyListText = computed(() => {
 
 <style scoped lang="scss">
 .surface {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }
@@ -241,7 +241,7 @@ const emptyListText = computed(() => {
   gap: 12px;
   margin-left: -4px;
   margin-right: -4px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: color-mix(in srgb, var(--app-surface) 95%, transparent);
   padding: 10px 16px;
@@ -296,7 +296,7 @@ const emptyListText = computed(() => {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  border-radius: 10px;
+  border-radius: 8px;
   padding: 6px 12px;
   font-size: 14px;
   cursor: pointer;

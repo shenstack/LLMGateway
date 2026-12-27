@@ -208,10 +208,10 @@ async function handleImport() {
 .panel {
   width: 100%;
   max-width: 512px;
-  border-radius: 16px;
+  border-radius: 14px;
   background: var(--app-surface);
   padding: 24px;
-  box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.2);
+  box-shadow: var(--app-pop-shadow);
 }
 .modal-title {
   margin: 0;
@@ -229,7 +229,7 @@ async function handleImport() {
   align-items: center;
   gap: 8px;
   border: 1px solid transparent;
-  border-radius: 12px;
+  border-radius: 8px;
   background: none;
   padding: 10px 16px;
   font-size: 14px;

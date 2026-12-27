@@ -348,7 +348,7 @@ function isQuotaPending(account: AuthAccount): boolean {
 }
 .row {
   cursor: pointer;
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--app-surface);
   padding: 16px;
   transition: opacity 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;

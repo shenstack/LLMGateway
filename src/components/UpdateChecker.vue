@@ -201,11 +201,11 @@ function updateSelected() {
   width: 100%;
   max-width: 384px;
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: 14px;
   border: 1px solid rgba(255, 255, 255, 0.1);
   background: rgba(24, 24, 27, 0.95);
   padding: 24px;
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.6);
+  box-shadow: var(--app-pop-shadow);
 }
 .top-line {
   pointer-events: none;

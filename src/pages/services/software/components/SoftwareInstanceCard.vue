@@ -86,7 +86,7 @@ const emit = defineEmits<{
 
 <style scoped lang="scss">
 .instance-card {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 16px;
@@ -105,7 +105,7 @@ const emit = defineEmits<{
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }
@@ -163,7 +163,7 @@ const emit = defineEmits<{
   width: 32px;
   align-items: center;
   justify-content: center;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   color: var(--el-text-color-secondary);
@@ -183,7 +183,7 @@ const emit = defineEmits<{
   display: flex;
   flex-direction: column;
   gap: 6px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 12px;

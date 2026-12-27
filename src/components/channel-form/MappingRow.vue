@@ -153,7 +153,7 @@ function addFrom() {
   display: flex;
   align-items: center;
   gap: 8px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 10px 12px;
@@ -234,11 +234,11 @@ function addFrom() {
   top: 100%;
   z-index: 50;
   margin-top: 6px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 8px;
-  box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.1), 0 8px 10px -6px rgba(15, 23, 42, 0.1);
+  box-shadow: var(--app-pop-shadow);
   max-height: 260px;
   overflow: auto;
 }

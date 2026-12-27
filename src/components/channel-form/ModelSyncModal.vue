@@ -145,7 +145,7 @@ function toggleAll(checked: boolean) {
   flex-direction: column;
   overflow: hidden;
   background: var(--app-surface);
-  border-radius: 20px;
+  border-radius: 14px;
 }
 .head {
   display: flex;
@@ -184,7 +184,7 @@ function toggleAll(checked: boolean) {
 .search {
   min-width: 0;
   flex: 1;
-  border-radius: 11px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 8px 12px;
@@ -264,7 +264,7 @@ function toggleAll(checked: boolean) {
 }
 .btn-cancel {
   border: 1px solid var(--el-border-color);
-  border-radius: 16px;
+  border-radius: 8px;
   background: var(--app-surface);
   padding: 10px 16px;
   font-size: 14px;
@@ -278,7 +278,7 @@ function toggleAll(checked: boolean) {
   align-items: center;
   gap: 8px;
   border: none;
-  border-radius: 16px;
+  border-radius: 8px;
   background: var(--el-color-primary);
   padding: 10px 16px;
   font-size: 14px;

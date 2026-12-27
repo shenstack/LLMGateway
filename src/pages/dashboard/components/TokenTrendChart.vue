@@ -473,9 +473,11 @@ const metricOptions = computed(() => [
 
 <style scoped lang="scss">
 .trend {
-  border-radius: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
-  padding: 24px;
+  padding: 20px;
+  box-shadow: var(--app-card-shadow);
 }
 .head {
   display: flex;
@@ -603,7 +605,7 @@ const metricOptions = computed(() => [
   border: 1px solid var(--el-border-color-lighter);
   background: color-mix(in srgb, var(--app-surface) 95%, transparent);
   padding: 12px;
-  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.1);
+  box-shadow: var(--app-pop-shadow);
   backdrop-filter: blur(4px);
 }
 .tooltip-title {

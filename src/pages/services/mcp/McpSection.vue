@@ -478,7 +478,7 @@ onBeforeUnmount(() => {
 .span-2 { grid-column: 1 / -1; }
 
 // 通用卡片
-.data-card { min-width: 0; border-radius: 16px; background: var(--app-surface); padding: 20px; }
+.data-card { min-width: 0; border-radius: 12px; background: var(--app-surface); padding: 20px; }
 .card-head { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
 .head-icon { color: var(--el-text-color-regular); }
 .card-title { margin: 0; font-size: 14px; font-weight: 600; color: var(--el-text-color-primary); }

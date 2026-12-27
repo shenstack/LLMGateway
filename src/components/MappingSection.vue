@@ -131,7 +131,7 @@ watch(serializedDisabled, (next) => {
 }
 .empty-box {
   border: 1px dashed var(--el-border-color);
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--el-fill-color-lighter);
   padding: 24px 16px;
   text-align: center;
@@ -154,7 +154,7 @@ watch(serializedDisabled, (next) => {
   align-items: center;
   gap: 6px;
   border: 1px solid var(--el-border-color);
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--app-surface);
   padding: 8px 14px;
   font-size: 13px;

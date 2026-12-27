@@ -161,7 +161,7 @@ async function activate(key: string, version: number) {
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 48px 24px;
@@ -176,7 +176,7 @@ async function activate(key: string, version: number) {
   gap: 16px;
 }
 .card {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 16px;
@@ -192,7 +192,7 @@ async function activate(key: string, version: number) {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
+  border-radius: 8px;
   background: linear-gradient(135deg, var(--el-color-primary), #4f46e5);
   padding: 12px;
   color: #fff;
@@ -247,7 +247,7 @@ async function activate(key: string, version: number) {
   flex-direction: column;
   align-items: center;
   gap: 8px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 48px 24px;
@@ -284,7 +284,7 @@ async function activate(key: string, version: number) {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--el-color-primary-light-9);
   color: var(--el-color-primary);
 }

@@ -236,7 +236,7 @@ async function handleSave() {
 
 <style scoped lang="scss">
 .surface {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }
@@ -261,7 +261,7 @@ async function handleSave() {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  border-radius: 10px;
+  border-radius: 8px;
   border: 1px solid var(--el-color-primary);
   background: var(--el-color-primary);
   padding: 8px 14px;
@@ -287,7 +287,7 @@ async function handleSave() {
   }
 }
 .section-card {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   padding: 16px;
   &.stack {
@@ -323,7 +323,7 @@ async function handleSave() {
 .text-input {
   width: 100%;
   box-sizing: border-box;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color);
   background: var(--app-surface);
   padding: 10px 14px;

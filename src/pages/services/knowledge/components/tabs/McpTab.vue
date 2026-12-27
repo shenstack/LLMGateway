@@ -187,7 +187,7 @@ const curlExamples = computed(() => {
 }
 .data-card {
   min-width: 0;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 20px;

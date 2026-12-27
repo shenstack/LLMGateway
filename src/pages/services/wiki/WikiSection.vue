@@ -233,7 +233,7 @@ async function handleProjectImported() {
 
 <style scoped lang="scss">
 .surface {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }
@@ -293,7 +293,7 @@ async function handleProjectImported() {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  border-radius: 10px;
+  border-radius: 8px;
   padding: 8px 14px;
   font-size: 14px;
   cursor: pointer;
@@ -354,7 +354,7 @@ async function handleProjectImported() {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  border-radius: 12px;
+  border-radius: 8px;
   &.active {
     background: #f5f3ff;
     color: #7c3aed;

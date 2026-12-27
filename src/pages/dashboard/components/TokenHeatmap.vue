@@ -197,9 +197,11 @@ function formatDay(day: string): string {
   display: flex;
   height: 100%;
   flex-direction: column;
-  border-radius: 24px;
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
-  padding: 24px;
+  padding: 20px;
+  box-shadow: var(--app-card-shadow);
 }
 .title {
   display: flex;

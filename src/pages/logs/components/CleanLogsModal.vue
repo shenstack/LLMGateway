@@ -66,11 +66,11 @@ watch(
   width: 100%;
   max-width: 32rem;
   margin: 0 16px;
-  border-radius: 16px;
+  border-radius: 14px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 24px;
-  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.2);
+  box-shadow: var(--app-pop-shadow);
 }
 .modal-title {
   margin: 0 0 4px;

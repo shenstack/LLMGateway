@@ -111,7 +111,7 @@ onBeforeUnmount(() => {
   width: 100%;
   max-width: 28rem;
   background: var(--app-surface);
-  border-radius: 28px;
+  border-radius: 14px;
   padding: 32px;
   box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
 }
@@ -127,7 +127,7 @@ onBeforeUnmount(() => {
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--el-color-primary);
   color: #fff;
   box-shadow: 0 12px 24px rgba(47, 111, 237, 0.24);
@@ -170,7 +170,7 @@ onBeforeUnmount(() => {
 .gate-input {
   height: 48px;
   width: 100%;
-  border-radius: 16px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color);
   background: var(--app-surface);
   padding: 0 16px 0 44px;
@@ -199,7 +199,7 @@ onBeforeUnmount(() => {
   justify-content: center;
   gap: 8px;
   border: none;
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--el-color-primary);
   color: #fff;
   font-size: 14px;

@@ -76,7 +76,7 @@ async function submit() {
 .login-card {
   width: 100%;
   max-width: 384px;
-  border-radius: 24px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 32px;
@@ -95,7 +95,7 @@ async function submit() {
   width: 48px;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--el-color-primary-light-9);
   color: var(--el-color-primary);
 }
@@ -118,7 +118,7 @@ async function submit() {
   gap: 16px;
 }
 .login-error {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-color-danger-light-5);
   background: var(--el-color-danger-light-9);
   padding: 12px 16px;

@@ -120,10 +120,10 @@ async function handleCreate() {
 .panel {
   width: 100%;
   max-width: 448px;
-  border-radius: 16px;
+  border-radius: 14px;
   background: var(--app-surface);
   padding: 24px;
-  box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.2);
+  box-shadow: var(--app-pop-shadow);
 }
 .modal-title {
   margin: 0;

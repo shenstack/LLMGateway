@@ -117,7 +117,7 @@ const metrics = computed<Metric[]>(() => [
   gap: 16px;
 }
 .surface {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }
@@ -141,7 +141,7 @@ const metrics = computed<Metric[]>(() => [
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 8px;
   &.tone-violet {
     background: #f5f3ff;

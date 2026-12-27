@@ -86,9 +86,11 @@ function cacheLabel(row: ModelStats): string {
 <style scoped lang="scss">
 .dist {
   height: 100%;
-  border-radius: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
-  padding: 24px;
+  padding: 20px;
+  box-shadow: var(--app-card-shadow);
 }
 .head {
   display: flex;
@@ -109,7 +111,7 @@ function cacheLabel(row: ModelStats): string {
 .head-icon { color: var(--el-text-color-placeholder); }
 .empty {
   margin-top: 20px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 32px;

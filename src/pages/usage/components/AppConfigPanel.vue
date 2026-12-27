@@ -456,7 +456,7 @@ const applyTip = computed(() => {
   min-height: 300px;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--app-surface);
   font-size: 14px;
   color: var(--el-text-color-placeholder);
@@ -467,7 +467,7 @@ const applyTip = computed(() => {
   gap: 16px;
 }
 .card {
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--app-surface);
   padding: 20px;
 }
@@ -485,7 +485,7 @@ const applyTip = computed(() => {
   width: 44px;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
+  border-radius: 8px;
   background: linear-gradient(135deg, var(--el-color-primary-light-9), var(--el-color-primary-light-8));
   color: var(--el-color-primary);
 }

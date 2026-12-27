@@ -202,7 +202,7 @@ async function handleDrop() {
 }
 .data-card {
   min-width: 0;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 20px;
@@ -288,7 +288,7 @@ async function handleDrop() {
 .full-btn {
   width: 100%;
   margin-left: 0;
-  border-radius: 12px;
+  border-radius: 8px;
 }
 .danger-btn {
   border-color: var(--el-color-danger-light-5);

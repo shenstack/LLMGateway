@@ -231,11 +231,11 @@ onBeforeUnmount(() => clearTimeout(copiedTimer));
 
 <style scoped lang="scss">
 .card {
-  border-radius: 24px;
+  border-radius: 12px;
   background: var(--app-surface);
   padding: 20px;
   transition: box-shadow 0.2s ease;
-  &:hover { box-shadow: 0 10px 15px rgba(0, 0, 0, 0.08); }
+  &:hover { box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08); }
   &.muted {
     opacity: 0.65;
     filter: saturate(0.5);
@@ -255,7 +255,7 @@ onBeforeUnmount(() => clearTimeout(copiedTimer));
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
+  border-radius: 12px;
   font-size: 18px;
   font-weight: 700;
   color: #fff;
@@ -494,7 +494,7 @@ onBeforeUnmount(() => clearTimeout(copiedTimer));
     color: #fff;
     &:hover:not(:disabled) { background: var(--el-color-primary-dark-2); }
   }
-  &.reset { background: #fff; }
+  &.reset { background: var(--app-surface); }
 }
 .shrink { flex-shrink: 0; }
 
@@ -511,10 +511,10 @@ onBeforeUnmount(() => clearTimeout(copiedTimer));
 .popup {
   width: 100%;
   max-width: 448px;
-  border-radius: 24px;
+  border-radius: 14px;
   background: var(--app-surface);
   padding: 24px;
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+  box-shadow: var(--app-pop-shadow);
 }
 .popup-head {
   display: flex;

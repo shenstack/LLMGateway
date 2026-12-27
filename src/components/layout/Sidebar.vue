@@ -96,7 +96,7 @@ function webLogout() {
         class="nav-item"
         :class="{ active: route.path === to || (to === '/' && route.path === '/') }"
       >
-        <span class="nav-icon"><component :is="Icon" :size="17" /></span>
+        <span class="nav-icon"><component :is="Icon" :size="16" /></span>
         <span class="nav-label">
           <span class="nav-title">{{ label }}</span>
           <span v-if="subLabel" class="nav-sub">({{ subLabel }})</span>
@@ -130,7 +130,7 @@ function webLogout() {
       </div>
 
       <button class="github-btn" @click="openUrl(githubUrl)">
-        <span class="nav-icon"><Link :size="17" /></span>
+        <span class="nav-icon"><Link :size="16" /></span>
         <span class="github-text">
           <span class="github-title">GitHub 开源仓库</span>
           <span class="github-sub">github.com/fuzhengwei/WaLiAPI</span>
@@ -158,15 +158,16 @@ function webLogout() {
 }
 
 .brand-card {
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
-  border-radius: 22px;
-  padding: 20px;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  padding: 16px;
+  box-shadow: var(--app-card-shadow);
 }
 
 .brand-logo {
-  height: 40px;
-  width: 40px;
+  height: 36px;
+  width: 36px;
   flex-shrink: 0;
   display: flex;
   align-items: center;
@@ -193,9 +194,9 @@ function webLogout() {
   gap: 8px;
 }
 .brand-name {
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 700;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.03em;
   color: var(--el-text-color-primary);
   line-height: 1;
 }
@@ -257,21 +258,21 @@ function webLogout() {
 }
 
 .nav {
-  margin-top: 16px;
+  margin-top: 12px;
   flex: 1;
   min-height: 0;
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
 }
 .nav-item {
   display: flex;
   align-items: center;
-  gap: 12px;
-  border-radius: 16px;
+  gap: 10px;
+  border-radius: 10px;
   border: 1px solid transparent;
-  padding: 12px 16px;
+  padding: 9px 12px;
   font-size: 14px;
   color: var(--el-text-color-regular);
   text-decoration: none;
@@ -284,17 +285,17 @@ function webLogout() {
     border-color: var(--el-color-primary-light-7);
     background: var(--app-surface);
     color: var(--el-text-color-primary);
-    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.05);
+    box-shadow: var(--app-card-shadow);
   }
 }
 .nav-icon {
-  height: 36px;
-  width: 36px;
+  height: 32px;
+  width: 32px;
   flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }
@@ -333,13 +334,15 @@ function webLogout() {
 .footer {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
+  padding-top: 10px;
 }
 .status-card {
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
-  border-radius: 20px;
-  padding: 16px;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  padding: 14px;
+  box-shadow: var(--app-card-shadow);
 }
 .status-head {
   margin-bottom: 12px;
@@ -387,10 +390,10 @@ function webLogout() {
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
-  padding: 12px;
+  padding: 10px;
   font-size: 12px;
   color: var(--el-text-color-secondary);
 }
@@ -422,10 +425,10 @@ svg.bad { color: var(--el-color-danger); }
   width: 100%;
   align-items: center;
   gap: 12px;
-  border-radius: 18px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: rgba(255, 255, 255, 0.7);
-  padding: 12px 16px;
+  padding: 10px 12px;
   text-align: left;
   font-size: 14px;
   color: var(--el-text-color-regular);
@@ -434,7 +437,7 @@ svg.bad { color: var(--el-color-danger); }
   &:hover {
     background: var(--app-surface);
     color: var(--el-text-color-primary);
-    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.05);
+    box-shadow: var(--app-card-shadow);
   }
 }
 .github-text {

@@ -104,7 +104,7 @@ const emit = defineEmits<{
 
 <style scoped lang="scss">
 .surface {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }
@@ -139,7 +139,7 @@ const emit = defineEmits<{
   gap: 12px;
 }
 .kb-card {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 20px;
@@ -160,7 +160,7 @@ const emit = defineEmits<{
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--el-fill-color);
   color: var(--el-text-color-secondary);
   &.active {

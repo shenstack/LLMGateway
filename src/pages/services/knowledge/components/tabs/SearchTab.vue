@@ -160,7 +160,7 @@ function onQueryKeydown(e: Event | KeyboardEvent) {
 }
 
 .surface {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }

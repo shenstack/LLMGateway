@@ -87,10 +87,10 @@ const emit = defineEmits<{
   width: 100%;
   max-width: 512px;
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: 14px;
   background: var(--app-surface);
   padding: 24px;
-  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--app-pop-shadow);
 }
 .head {
   margin-bottom: 4px;
@@ -122,7 +122,7 @@ const emit = defineEmits<{
   width: 100%;
   align-items: flex-start;
   gap: 12px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 16px;
@@ -145,7 +145,7 @@ const emit = defineEmits<{
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   &.highlight-border {

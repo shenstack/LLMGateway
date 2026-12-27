@@ -161,7 +161,7 @@ const isWl = computed(() => props.variant === "whitelist");
 
 <style scoped lang="scss">
 .section {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid;
   padding: 16px;
   &.wl {

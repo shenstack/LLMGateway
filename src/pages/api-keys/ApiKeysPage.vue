@@ -301,7 +301,7 @@ function lastCallText(s: ApiKeyStats | undefined): string {
   flex-direction: column;
   align-items: center;
   gap: 8px;
-  border-radius: 24px;
+  border-radius: 12px;
   background: var(--app-surface);
   padding: 48px 24px;
 }
@@ -332,7 +332,7 @@ function lastCallText(s: ApiKeyStats | undefined): string {
   align-items: flex-start;
   justify-content: space-between;
   gap: 16px;
-  border-radius: 24px;
+  border-radius: 12px;
   background: var(--app-surface);
   padding: 20px;
 }
@@ -385,7 +385,7 @@ function lastCallText(s: ApiKeyStats | undefined): string {
   display: flex;
   align-items: center;
   gap: 8px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-dark);
   padding: 12px;
@@ -404,7 +404,7 @@ function lastCallText(s: ApiKeyStats | undefined): string {
   flex-shrink: 0;
   display: flex;
   border: 1px solid var(--el-border-color-lighter);
-  border-radius: 10px;
+  border-radius: 8px;
   background: transparent;
   padding: 8px 12px;
   cursor: pointer;
@@ -461,7 +461,7 @@ function lastCallText(s: ApiKeyStats | undefined): string {
 // 统计卡
 .stats-box {
   margin-top: 16px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 16px;
@@ -563,7 +563,7 @@ function lastCallText(s: ApiKeyStats | undefined): string {
   position: relative;
   display: flex;
   border: 1px solid var(--el-border-color-lighter);
-  border-radius: 10px;
+  border-radius: 8px;
   background: transparent;
   padding: 8px 12px;
   cursor: pointer;

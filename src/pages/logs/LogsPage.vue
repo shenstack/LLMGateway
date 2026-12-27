@@ -702,7 +702,7 @@ function goto(p: number | "…") {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  border-radius: 10px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 8px 12px;
@@ -749,7 +749,7 @@ function goto(p: number | "…") {
   flex-direction: column;
   gap: 6px;
   margin-bottom: 12px;
-  border-radius: 14px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 10px 14px;
@@ -809,21 +809,25 @@ function goto(p: number | "…") {
 }
 .chip-client {
   &:hover {
-    border-color: #99f6e4;
-    background: #f0fdfa;
+    border-color: color-mix(in srgb, #14b8a6 45%, transparent);
+    background: color-mix(in srgb, #14b8a6 10%, transparent);
     color: #0f766e;
   }
   &.active {
-    border-color: rgba(20, 184, 166, 0.6);
-    background: #f0fdfa;
+    border-color: color-mix(in srgb, #14b8a6 60%, transparent);
+    background: color-mix(in srgb, #14b8a6 12%, transparent);
     font-weight: 500;
     color: #0f766e;
-    box-shadow: 0 0 0 1px rgba(20, 184, 166, 0.25);
+    box-shadow: 0 0 0 1px color-mix(in srgb, #14b8a6 25%, transparent);
     .chip-count,
     .chip-x {
       color: #14b8a6;
     }
   }
+}
+:global(html.dark) .chip-client:hover,
+:global(html.dark) .chip-client.active {
+  color: #5eead4;
 }
 .chip-channel {
   &:hover {
@@ -845,9 +849,10 @@ function goto(p: number | "…") {
 }
 
 .search-panel {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
+  box-shadow: var(--app-card-shadow);
   padding: 16px;
 }
 .search-main {
@@ -959,7 +964,7 @@ function goto(p: number | "…") {
   min-width: 0;
   flex-direction: column;
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }

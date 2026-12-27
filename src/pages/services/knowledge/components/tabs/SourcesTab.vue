@@ -175,7 +175,7 @@ async function onImported() {
 .loading-icon { color: var(--el-text-color-placeholder); }
 
 .surface {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }

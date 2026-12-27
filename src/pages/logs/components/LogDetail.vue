@@ -920,7 +920,7 @@ const responseFallbackCopyLabel = computed(() => (choicesParseError.value ? "复
 
 .tabs-card {
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }

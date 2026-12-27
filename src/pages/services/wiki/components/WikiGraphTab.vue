@@ -550,7 +550,7 @@ function labelStyle(active: boolean, dimmed: boolean): Record<string, string | n
 
 <style scoped lang="scss">
 .surface {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }

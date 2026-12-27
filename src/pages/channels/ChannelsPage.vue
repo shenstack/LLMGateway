@@ -861,7 +861,7 @@ function resultOf(ch: Channel) {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-color-danger-light-5);
   background: var(--el-color-danger-light-9);
   padding: 12px 16px;
@@ -885,7 +885,7 @@ function resultOf(ch: Channel) {
   flex-direction: column;
   align-items: center;
   gap: 8px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 48px 24px;
@@ -913,7 +913,7 @@ function resultOf(ch: Channel) {
   gap: 12px;
 }
 .channel-card {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 16px;

@@ -398,7 +398,7 @@ async function handleSave() {
 }
 .data-card {
   min-width: 0;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 20px;
@@ -440,7 +440,7 @@ async function handleSave() {
 .text-input {
   width: 100%;
   border: 1px solid var(--el-border-color);
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--app-surface);
   padding: 8px 12px;
   font-family: inherit;
@@ -498,7 +498,7 @@ async function handleSave() {
   align-items: center;
   justify-content: space-between;
   border: 1px solid var(--el-border-color);
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--app-surface);
   padding: 8px 12px;
   font-size: 14px;
@@ -532,11 +532,11 @@ async function handleSave() {
   width: 100%;
   max-height: 280px;
   overflow: auto;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 8px;
-  box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.18);
+  box-shadow: var(--app-pop-shadow);
 }
 .picker-item {
   display: flex;

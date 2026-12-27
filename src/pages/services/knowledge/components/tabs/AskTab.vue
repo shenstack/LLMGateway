@@ -394,7 +394,7 @@ function onKeywordWeightInput(e: Event) {
   align-items: center;
   gap: 12px;
   border-bottom: 1px solid var(--el-border-color-lighter);
-  border-radius: 16px 16px 0 0;
+  border-radius: 12px 12px 0 0;
   background: color-mix(in srgb, var(--app-bg) 60%, transparent);
   padding: 12px 16px;
 }
@@ -404,7 +404,7 @@ function onKeywordWeightInput(e: Event) {
   align-items: center;
   gap: 8px;
   border: 1px solid var(--el-border-color-lighter);
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--app-surface);
   padding: 8px 12px;
   font-size: 12px;
@@ -452,11 +452,11 @@ function onKeywordWeightInput(e: Event) {
   margin-top: 6px;
   max-height: 280px;
   overflow: auto;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 8px;
-  box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.18);
+  box-shadow: var(--app-pop-shadow);
 }
 .channel-panel { width: 224px; }
 .model-panel {
@@ -641,7 +641,7 @@ function onKeywordWeightInput(e: Event) {
 .input-bar {
   flex-shrink: 0;
   border-top: 1px solid var(--el-border-color-lighter);
-  border-radius: 0 0 16px 16px;
+  border-radius: 0 0 8px 8px;
   background: color-mix(in srgb, var(--app-bg) 40%, transparent);
   padding: 12px 16px;
 }
@@ -656,7 +656,7 @@ function onKeywordWeightInput(e: Event) {
   max-height: 128px;
   resize: none;
   border: 1px solid var(--el-border-color-lighter);
-  border-radius: 16px;
+  border-radius: 8px;
   background: var(--app-surface);
   padding: 10px 14px;
   font-family: inherit;

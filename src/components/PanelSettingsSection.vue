@@ -178,7 +178,7 @@ async function submitPassword() {
 <style scoped lang="scss">
 .panel-settings {
   background: var(--app-surface);
-  border-radius: 24px;
+  border-radius: 12px;
   padding: 24px;
   display: flex;
   flex-direction: column;
@@ -191,7 +191,7 @@ async function submitPassword() {
 }
 .card-icon {
   display: flex;
-  border-radius: 16px;
+  border-radius: 12px;
   background: var(--el-fill-color-light);
   padding: 12px;
   color: var(--el-color-primary);
@@ -217,7 +217,7 @@ async function submitPassword() {
   color: var(--el-text-color-secondary);
 }
 .form-msg {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid;
   padding: 10px 16px;
   font-size: 13px;

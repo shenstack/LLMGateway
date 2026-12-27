@@ -182,10 +182,10 @@ function entryBtnText(e: ClihubEntry): string {
   max-width: 672px;
   flex-direction: column;
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: 14px;
   background: var(--app-surface);
   padding: 24px;
-  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--app-pop-shadow);
 }
 .head {
   margin-bottom: 4px;
@@ -216,7 +216,7 @@ function entryBtnText(e: ClihubEntry): string {
   display: flex;
   align-items: flex-start;
   gap: 8px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid;
   padding: 8px 12px;
   font-size: 12px;
@@ -241,7 +241,7 @@ function entryBtnText(e: ClihubEntry): string {
 }
 .hub-warn {
   margin-bottom: 12px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-color-warning-light-5);
   background: var(--el-color-warning-light-9);
   padding: 8px 12px;
@@ -258,7 +258,7 @@ function entryBtnText(e: ClihubEntry): string {
 .search-input {
   margin-bottom: 12px;
   width: 100%;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 8px 12px;
@@ -273,7 +273,7 @@ function entryBtnText(e: ClihubEntry): string {
   min-height: 0;
   flex: 1;
   overflow-y: auto;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
 }
 .hint {
@@ -334,7 +334,7 @@ function entryBtnText(e: ClihubEntry): string {
 }
 .entry-btn {
   flex-shrink: 0;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 6px 12px;

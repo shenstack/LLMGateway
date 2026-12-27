@@ -122,7 +122,7 @@ function toggleRetrievalDetails(index: number) {
 }
 .msg-bubble {
   max-width: 80%;
-  border-radius: 16px;
+  border-radius: 12px;
   padding: 12px 16px;
   font-size: 14px;
   &.user {

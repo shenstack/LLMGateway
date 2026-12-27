@@ -455,9 +455,11 @@ function mappingPairsOf(
 .stage {
   position: relative;
   overflow: hidden;
-  border-radius: 24px;
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
-  padding: 24px;
+  padding: 20px;
+  box-shadow: var(--app-card-shadow);
 }
 .stage-head {
   display: flex;
@@ -525,7 +527,7 @@ function mappingPairsOf(
   color: var(--el-text-color-placeholder);
 }
 .empty-box {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px dashed var(--el-border-color);
   padding: 16px;
   font-size: 12px;
@@ -534,7 +536,7 @@ function mappingPairsOf(
 
 // Key 节点
 .key-node {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 12px 16px;
@@ -622,7 +624,7 @@ function mappingPairsOf(
   flex-direction: column;
   align-items: center;
   gap: 8px;
-  border-radius: 24px;
+  border-radius: 12px;
   border: 2px solid var(--el-color-primary-light-7);
   background: linear-gradient(to bottom, var(--el-color-primary-light-9), var(--app-surface));
   padding: 24px 28px;
@@ -641,7 +643,7 @@ function mappingPairsOf(
   width: 56px;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
+  border-radius: 12px;
   background: linear-gradient(135deg, var(--el-color-primary), var(--el-color-primary-dark-2));
   box-shadow: 0 10px 15px rgba(47, 111, 237, 0.2);
 }
@@ -711,7 +713,7 @@ function mappingPairsOf(
 }
 .more-link {
   display: block;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px dashed var(--el-border-color);
   padding: 8px 14px;
   text-align: center;
@@ -741,7 +743,7 @@ function mappingPairsOf(
 
 // 流量明细
 .flow-section {
-  border-radius: 24px;
+  border-radius: 12px;
   background: var(--app-surface);
   padding: 24px;
 }

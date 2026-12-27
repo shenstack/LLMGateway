@@ -238,7 +238,7 @@ function onFormKeydown(e: KeyboardEvent) {
   max-height: 90vh;
   overflow-y: auto;
   background: var(--app-surface);
-  border-radius: 28px;
+  border-radius: 14px;
 }
 .head {
   position: sticky;
@@ -311,7 +311,7 @@ function onFormKeydown(e: KeyboardEvent) {
 
 // 自定义密钥折叠区
 .custom-key {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   overflow: hidden;

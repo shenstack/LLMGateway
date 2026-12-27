@@ -53,10 +53,10 @@ const emit = defineEmits<{ close: [] }>();
   max-width: 672px;
   flex-direction: column;
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: 14px;
   background: var(--app-surface);
   padding: 24px;
-  box-shadow: 0 20px 25px rgba(0, 0, 0, 0.12);
+  box-shadow: var(--app-pop-shadow);
 }
 .head {
   margin-bottom: 12px;
@@ -84,7 +84,7 @@ const emit = defineEmits<{ close: [] }>();
   min-height: 0;
   flex: 1;
   overflow-y: auto;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   padding: 12px;
 }

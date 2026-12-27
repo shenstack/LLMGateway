@@ -322,7 +322,7 @@ function isMonthly(credit: AuthResetCredit) {
   align-items: center;
   justify-content: center;
   padding: 12px;
-  background: rgba(241, 245, 249, 0.45);
+  background: color-mix(in srgb, var(--app-bg) 55%, transparent);
   backdrop-filter: blur(2px);
   @media (min-width: 1024px) {
     justify-content: flex-end;
@@ -336,11 +336,11 @@ function isMonthly(credit: AuthResetCredit) {
   max-width: 780px;
   flex-direction: column;
   overflow: hidden;
-  border-radius: 26px;
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  background: #fff;
-  color: #0f172a;
-  box-shadow: 0 22px 70px rgba(47, 77, 148, 0.18);
+  border-radius: 14px;
+  border: 1px solid var(--el-border-color-lighter);
+  background: var(--app-surface);
+  color: var(--el-text-color-primary);
+  box-shadow: var(--app-pop-shadow);
   outline: none;
   @media (min-width: 1024px) { max-height: calc(100vh - 64px); }
 }
@@ -361,10 +361,10 @@ function isMonthly(credit: AuthResetCredit) {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
-  border: 1px solid #e2e8f0;
-  background: #fff;
-  color: #0f172a;
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color);
+  background: var(--app-surface);
+  color: var(--el-text-color-primary);
 }
 .head-text {
   min-width: 0;
@@ -375,7 +375,7 @@ function isMonthly(credit: AuthResetCredit) {
   font-size: 24px;
   font-weight: 600;
   letter-spacing: -0.01em;
-  color: #020617;
+  color: var(--el-text-color-primary);
 }
 .account {
   margin: 4px 0 0;
@@ -384,13 +384,13 @@ function isMonthly(credit: AuthResetCredit) {
   white-space: nowrap;
   font-size: 16px;
   font-weight: 500;
-  color: #64748b;
+  color: var(--el-text-color-secondary);
 }
 .lead {
   margin: 12px 0 0;
   font-size: 14px;
   line-height: 24px;
-  color: #64748b;
+  color: var(--el-text-color-secondary);
 }
 .close-btn {
   display: flex;
@@ -401,11 +401,11 @@ function isMonthly(credit: AuthResetCredit) {
   justify-content: center;
   border: none;
   background: none;
-  border-radius: 12px;
+  border-radius: 8px;
   cursor: pointer;
-  color: #94a3b8;
+  color: var(--el-text-color-placeholder);
   transition: background-color 0.15s ease, color 0.15s ease;
-  &:hover:not(:disabled) { background: #f1f5f9; color: #334155; }
+  &:hover:not(:disabled) { background: var(--el-fill-color-light); color: var(--el-text-color-primary); }
   &:disabled { opacity: 0.4; }
 }
 
@@ -423,15 +423,15 @@ function isMonthly(credit: AuthResetCredit) {
   margin: 0;
   font-size: 18px;
   font-weight: 600;
-  color: #0f172a;
+  color: var(--el-text-color-primary);
 }
 .total-tag {
   border-radius: 999px;
-  background: #f1f5f9;
+  background: var(--el-fill-color-light);
   padding: 4px 12px;
   font-size: 12px;
   font-weight: 500;
-  color: #64748b;
+  color: var(--el-text-color-secondary);
 }
 .loading {
   display: flex;
@@ -440,22 +440,22 @@ function isMonthly(credit: AuthResetCredit) {
   justify-content: center;
   gap: 8px;
   font-size: 14px;
-  color: #64748b;
+  color: var(--el-text-color-secondary);
 }
 .empty {
-  border-radius: 16px;
-  border: 1px dashed #e2e8f0;
+  border-radius: 12px;
+  border: 1px dashed var(--el-border-color);
   padding: 32px 20px;
   text-align: center;
   font-size: 14px;
-  color: #64748b;
+  color: var(--el-text-color-secondary);
 }
 .fallback-link {
   display: inline-flex;
   align-items: center;
   gap: 4px;
   margin-top: 8px;
-  color: #2563eb;
+  color: var(--el-color-primary);
   text-decoration: none;
   &:hover { text-decoration: underline; }
   &.big { margin-top: 16px; font-size: 14px; }
@@ -470,19 +470,19 @@ function isMonthly(credit: AuthResetCredit) {
   width: 100%;
   align-items: center;
   gap: 16px;
-  border-radius: 19px;
-  border: 1px solid #e2e8f0;
-  background: #fff;
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color);
+  background: var(--app-surface);
   padding: 20px;
   text-align: left;
   cursor: pointer;
   transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
-  &:hover:not(:disabled) { border-color: #bfdbfe; }
+  &:hover:not(:disabled) { border-color: var(--el-color-primary-light-5); }
   &:disabled { cursor: default; }
   &.checked {
-    border-color: #60a5fa;
-    background: rgba(239, 246, 255, 0.25);
-    box-shadow: 0 3px 16px rgba(70, 111, 245, 0.07);
+    border-color: var(--el-color-primary);
+    background: var(--el-color-primary-light-9);
+    box-shadow: var(--app-card-shadow);
   }
 }
 .credit-mark {
@@ -492,9 +492,9 @@ function isMonthly(credit: AuthResetCredit) {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
-  background: linear-gradient(135deg, #cffafe, #f0fdfa);
-  color: #0f172a;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--el-color-primary-light-8), var(--el-color-primary-light-9));
+  color: var(--el-color-primary);
 }
 .credit-info {
   min-width: 0;
@@ -507,23 +507,23 @@ function isMonthly(credit: AuthResetCredit) {
   white-space: nowrap;
   font-size: 16px;
   font-weight: 600;
-  color: #0f172a;
+  color: var(--el-text-color-primary);
 }
 .credit-desc {
   display: block;
   margin-top: 4px;
   font-size: 14px;
-  color: #64748b;
+  color: var(--el-text-color-secondary);
 }
 .credit-tag {
   display: inline-flex;
   margin-top: 6px;
   border-radius: 6px;
-  background: #eff6ff;
+  background: var(--el-color-primary-light-9);
   padding: 2px 8px;
   font-size: 12px;
   font-weight: 600;
-  color: #2563eb;
+  color: var(--el-color-primary);
 }
 .credit-meta {
   display: none;
@@ -531,7 +531,7 @@ function isMonthly(credit: AuthResetCredit) {
   text-align: right;
   font-size: 14px;
   line-height: 24px;
-  color: #64748b;
+  color: var(--el-text-color-secondary);
   @media (min-width: 640px) { display: block; }
 }
 .meta-line { display: block; }
@@ -543,11 +543,11 @@ function isMonthly(credit: AuthResetCredit) {
   align-items: center;
   justify-content: center;
   border-radius: 999px;
-  border: 2px solid #cbd5e1;
-  background: #fff;
+  border: 2px solid var(--el-border-color-darker);
+  background: var(--app-surface);
   &.checked {
-    border-color: #3b82f6;
-    background: #3b82f6;
+    border-color: var(--el-color-primary);
+    background: var(--el-color-primary);
   }
 }
 .radio-dot {
@@ -572,17 +572,17 @@ function isMonthly(credit: AuthResetCredit) {
   display: flex;
   align-items: center;
   gap: 12px;
-  border-radius: 16px;
-  background: rgba(239, 246, 255, 0.7);
+  border-radius: 12px;
+  background: var(--el-color-primary-light-9);
   padding: 12px 16px;
   font-size: 12px;
   line-height: 20px;
-  color: #64748b;
+  color: var(--el-text-color-secondary);
   p { margin: 0; }
 }
 .tips-icon {
   flex-shrink: 0;
-  color: #3b82f6;
+  color: var(--el-color-primary);
 }
 .footer-actions {
   display: flex;
@@ -608,25 +608,25 @@ function isMonthly(credit: AuthResetCredit) {
   justify-content: center;
   border-radius: 999px;
   &.success {
-    background: #d1fae5;
-    color: #059669;
+    background: var(--el-color-success-light-9);
+    color: var(--el-color-success);
   }
   &.warn {
-    background: #fef3c7;
-    color: #d97706;
+    background: var(--el-color-warning-light-9);
+    color: var(--el-color-warning);
   }
 }
 .result-title {
   margin: 20px 0 0;
   font-size: 24px;
   font-weight: 600;
-  color: #0f172a;
+  color: var(--el-text-color-primary);
 }
 .result-desc {
   margin: 8px auto 0;
   max-width: 28rem;
   font-size: 14px;
-  color: #64748b;
+  color: var(--el-text-color-secondary);
   &.block {
     margin-top: 12px;
     line-height: 24px;
@@ -635,12 +635,12 @@ function isMonthly(credit: AuthResetCredit) {
 .task-line {
   margin: 8px 0 0;
   font-size: 12px;
-  color: #94a3b8;
+  color: var(--el-text-color-placeholder);
 }
 .refresh-warn {
   margin: 12px 0 0;
   font-size: 14px;
-  color: #d97706;
+  color: var(--el-color-warning);
 }
 .result-btn { margin-top: 28px; }
 .result-close { margin-top: 28px; }

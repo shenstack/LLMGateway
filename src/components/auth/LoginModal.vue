@@ -348,10 +348,10 @@ function onHeaderClose() {
 .panel {
   width: 100%;
   max-width: 512px;
-  border-radius: 24px;
+  border-radius: 14px;
   background: var(--app-surface);
   padding: 24px;
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+  box-shadow: var(--app-pop-shadow);
 }
 .head {
   display: flex;
@@ -395,7 +395,7 @@ function onHeaderClose() {
 }
 .choice-btn {
   width: 100%;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color);
   background: transparent;
   padding: 16px;
@@ -439,7 +439,7 @@ function onHeaderClose() {
   display: flex;
   align-items: center;
   gap: 12px;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-light);
   padding: 10px 12px;

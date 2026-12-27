@@ -61,9 +61,11 @@ function pctOf(tokens: number): number {
 
 <style scoped lang="scss">
 .composition {
-  border-radius: 24px;
+  border-radius: 12px;
+  border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
-  padding: 24px;
+  padding: 20px;
+  box-shadow: var(--app-card-shadow);
 }
 .head {
   display: flex;

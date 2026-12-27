@@ -67,10 +67,10 @@ onBeforeUnmount(() => {
   position: relative;
   width: 100%;
   max-width: 448px;
-  border-radius: 24px;
+  border-radius: 14px;
   background: var(--app-surface);
   padding: 28px;
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  box-shadow: var(--app-pop-shadow);
 }
 .close-btn {
   position: absolute;
@@ -100,7 +100,7 @@ onBeforeUnmount(() => {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
+  border-radius: 8px;
   border: 1px solid #ede9fe;
   background: #f5f3ff;
   padding: 10px;
@@ -134,7 +134,7 @@ onBeforeUnmount(() => {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  border-radius: 10px;
+  border-radius: 8px;
   padding: 8px 14px;
   font-size: 14px;
   cursor: pointer;

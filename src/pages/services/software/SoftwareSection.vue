@@ -459,7 +459,7 @@ const pagedLogs = computed(() =>
   display: flex;
   align-items: center;
   gap: 8px;
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   padding: 12px 16px;
@@ -475,7 +475,7 @@ const pagedLogs = computed(() =>
   color: var(--el-text-color-regular);
 }
 .error-banner {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-color-danger-light-5);
   background: var(--el-color-danger-light-9);
   padding: 12px 16px;
@@ -493,7 +493,7 @@ const pagedLogs = computed(() =>
   align-items: center;
   gap: 6px;
   white-space: nowrap;
-  border-radius: 12px;
+  border-radius: 8px;
   border: 1px solid transparent;
   background: none;
   padding: 8px 12px;

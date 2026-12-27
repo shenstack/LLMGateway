@@ -73,7 +73,7 @@ function handleCurlImport() {
 
 <style scoped lang="scss">
 .curl-panel {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--el-fill-color-lighter);
   overflow: hidden;

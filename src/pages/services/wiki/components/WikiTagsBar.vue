@@ -68,7 +68,7 @@ onBeforeUnmount(() => {
 
 <style scoped lang="scss">
 .surface {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
 }
@@ -151,70 +151,79 @@ onBeforeUnmount(() => {
   font-size: 9px;
   opacity: 0.6;
 }
+// 彩色标签：半透明底色在明暗主题下自动适配（暗色下为深底淡彩），文字在暗色下提亮
 .tone-0 {
-  border-color: #ddd6fe;
-  background: #f5f3ff;
+  border-color: color-mix(in srgb, #8b5cf6 30%, transparent);
+  background: color-mix(in srgb, #8b5cf6 10%, transparent);
   color: #6d28d9;
   &:hover {
-    background: #ede9fe;
+    background: color-mix(in srgb, #8b5cf6 16%, transparent);
   }
 }
 .tone-1 {
-  border-color: #bfdbfe;
-  background: #eff6ff;
+  border-color: color-mix(in srgb, #3b82f6 30%, transparent);
+  background: color-mix(in srgb, #3b82f6 10%, transparent);
   color: #1d4ed8;
   &:hover {
-    background: #dbeafe;
+    background: color-mix(in srgb, #3b82f6 16%, transparent);
   }
 }
 .tone-2 {
-  border-color: #a7f3d0;
-  background: #ecfdf5;
+  border-color: color-mix(in srgb, #10b981 30%, transparent);
+  background: color-mix(in srgb, #10b981 10%, transparent);
   color: #047857;
   &:hover {
-    background: #d1fae5;
+    background: color-mix(in srgb, #10b981 16%, transparent);
   }
 }
 .tone-3 {
-  border-color: #fde68a;
-  background: #fffbeb;
+  border-color: color-mix(in srgb, #f59e0b 30%, transparent);
+  background: color-mix(in srgb, #f59e0b 10%, transparent);
   color: #b45309;
   &:hover {
-    background: #fef3c7;
+    background: color-mix(in srgb, #f59e0b 16%, transparent);
   }
 }
 .tone-4 {
-  border-color: #fecdd3;
-  background: #fff1f2;
+  border-color: color-mix(in srgb, #f43f5e 30%, transparent);
+  background: color-mix(in srgb, #f43f5e 10%, transparent);
   color: #be123c;
   &:hover {
-    background: #ffe4e6;
+    background: color-mix(in srgb, #f43f5e 16%, transparent);
   }
 }
 .tone-5 {
-  border-color: #c7d2fe;
-  background: #eef2ff;
+  border-color: color-mix(in srgb, #6366f1 30%, transparent);
+  background: color-mix(in srgb, #6366f1 10%, transparent);
   color: #4338ca;
   &:hover {
-    background: #e0e7ff;
+    background: color-mix(in srgb, #6366f1 16%, transparent);
   }
 }
 .tone-6 {
-  border-color: #a5f3fc;
-  background: #ecfeff;
+  border-color: color-mix(in srgb, #06b6d4 30%, transparent);
+  background: color-mix(in srgb, #06b6d4 10%, transparent);
   color: #0e7490;
   &:hover {
-    background: #cffafe;
+    background: color-mix(in srgb, #06b6d4 16%, transparent);
   }
 }
 .tone-7 {
-  border-color: #f5d0fe;
-  background: #fdf4ff;
+  border-color: color-mix(in srgb, #d946ef 30%, transparent);
+  background: color-mix(in srgb, #d946ef 10%, transparent);
   color: #a21caf;
   &:hover {
-    background: #fae8ff;
+    background: color-mix(in srgb, #d946ef 16%, transparent);
   }
 }
+:global(html.dark) .tone-0 { color: #c4b5fd; }
+:global(html.dark) .tone-1 { color: #93c5fd; }
+:global(html.dark) .tone-2 { color: #6ee7b7; }
+:global(html.dark) .tone-3 { color: #fcd34d; }
+:global(html.dark) .tone-4 { color: #fda4af; }
+:global(html.dark) .tone-5 { color: #a5b4fc; }
+:global(html.dark) .tone-6 { color: #67e8f9; }
+:global(html.dark) .tone-7 { color: #f0abfc; }
 @keyframes pulse {
   50% {
     opacity: 0.5;

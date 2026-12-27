@@ -206,7 +206,7 @@ const verifications = [
   gap: 16px;
 }
 .card {
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid var(--el-border-color-lighter);
   background: var(--app-surface);
   padding: 16px;
@@ -230,7 +230,7 @@ const verifications = [
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  border-radius: 16px;
+  border-radius: 8px;
   background: linear-gradient(135deg, var(--el-color-primary), #4f46e5);
   padding: 12px;
   color: #fff;
