@@ -1,0 +1,178 @@
+src/components/ImportDialog.vue
+  h_01f763ff387e6d 349,390,430,443,468,503,564
+src/components/MappingSection.vue
+  h_01f763ff387e6d 134,157
+src/components/PanelSettingsSection.vue
+  h_01f763ff387e6d 181,194,220
+src/components/UpdateChecker.vue
+  h_01f763ff387e6d 204,208
+src/components/WebAdminGate.vue
+  h_01f763ff387e6d 114,130,173,202
+src/components/auth/AccountCard.vue
+  h_01f763ff387e6d 234,238,258,497,514,517
+src/components/auth/AccountList.vue
+  h_01f763ff387e6d 351
+src/components/auth/EditModal.vue
+  h_01f763ff387e6d 152,155,202
+src/components/auth/LoginModal.vue
+  h_01f763ff387e6d 351,354,398,442
+src/components/auth/ModelSyncModal.vue
+  h_01f763ff387e6d 100,103,133
+src/components/auth/ResetCreditDialog.vue
+  h_01f763ff387e6d 325,339-343,364-367,378,387,393,404,406,408,426,430,434,443,446-447,451,458,473-475,480,483-485,495-497,510,516,522,526,534,546-547,549-550,575-576,580,585,611-612,615-616,623,629,638,643
+src/components/channel-form/MappingRow.vue
+  h_01f763ff387e6d 156,237,241
+src/components/channel-form/ModelSyncModal.vue
+  h_01f763ff387e6d 148,187,267,281
+src/components/layout/Sidebar.vue
+  h_01f763ff387e6d 99,133,161-162,164-165,169-170,197,199,261,267,272-273,275,288,292-293,298,337-338,341-342,344-345,393,396,428,431,440
+src/pages/api-keys/ApiKeysPage.vue
+  h_01f763ff387e6d 304,335,388,407,464,566
+src/pages/api-keys/components/ApiKeyForm.vue
+  h_01f763ff387e6d 241,314
+src/pages/api-keys/components/KnowledgeAccessDialog.vue
+  h_01f763ff387e6d 118,121
+src/pages/api-keys/components/RestrictionSection.vue
+  h_01f763ff387e6d 164
+src/pages/api-keys/components/WikiAccessDialog.vue
+  h_01f763ff387e6d 127,130
+src/pages/auth-channels/AuthChannelsPage.vue
+  h_01f763ff387e6d 704,755,779,811,823
+src/pages/channels/ChannelsPage.vue
+  h_01f763ff387e6d 864,888,916
+src/pages/channels/components/ChannelForm.vue
+  h_01f763ff387e6d 1255,1321,1356,1364,1383,1547,1594
+src/pages/channels/components/channel-form/CurlImportPanel.vue
+  h_01f763ff387e6d 76
+src/pages/channels/components/channel-form/DraftTestModal.vue
+  h_01f763ff387e6d 126,166,188,197
+src/pages/channels/components/channel-form/ProviderDropdown.vue
+  h_01f763ff387e6d 147,205,209
+src/pages/dashboard/DashboardPage.vue
+  h_01f763ff387e6d 403-404,406-408,440,444,446,467,469,476,506,544-545,548,552,585,588,613,643,686,688-689,711,735,814,845
+src/pages/dashboard/components/ModelDistributionTable.vue
+  h_01f763ff387e6d 89-90,92-93,114
+src/pages/dashboard/components/PromptPartComposition.vue
+  h_01f763ff387e6d 64-65,67-68
+src/pages/dashboard/components/RouteMapCard.vue
+  h_01f763ff387e6d 458-459,461-462,530,539,627,646,716,746
+src/pages/dashboard/components/TokenHeatmap.vue
+  h_01f763ff387e6d 200-201,203-204
+src/pages/dashboard/components/TokenTrendChart.vue
+  h_01f763ff387e6d 476-477,479-480,608
+src/pages/dashboard/components/route-map/UpstreamNode.vue
+  h_01f763ff387e6d 113
+src/pages/logs/LogsPage.vue
+  h_01f763ff387e6d 705,752,812-813,817-818,821,828-831,852,855,967
+src/pages/logs/components/CleanConfirmModal.vue
+  h_01f763ff387e6d 88,92
+src/pages/logs/components/CleanLogsModal.vue
+  h_01f763ff387e6d 69,73
+src/pages/logs/components/LogDetail.vue
+  h_01f763ff387e6d 923
+src/pages/services/ServicesPage.vue
+  h_01f763ff387e6d 167,184
+src/pages/services/knowledge/components/CreateKbModal.vue
+  h_01f763ff387e6d 123,126
+src/pages/services/knowledge/components/ImportSourceModal.vue
+  h_01f763ff387e6d 211,214,232
+src/pages/services/knowledge/components/KbDetail.vue
+  h_01f763ff387e6d 96
+src/pages/services/knowledge/components/KbList.vue
+  h_01f763ff387e6d 107,142,163
+src/pages/services/knowledge/components/tabs/AskConversation.vue
+  h_01f763ff387e6d 125
+src/pages/services/knowledge/components/tabs/AskTab.vue
+  h_01f763ff387e6d 397,407,455,459,644,659
+src/pages/services/knowledge/components/tabs/DocumentsTab.vue
+  h_01f763ff387e6d 334,420
+src/pages/services/knowledge/components/tabs/IndexTab.vue
+  h_01f763ff387e6d 205,291
+src/pages/services/knowledge/components/tabs/McpTab.vue
+  h_01f763ff387e6d 190
+src/pages/services/knowledge/components/tabs/SearchTab.vue
+  h_01f763ff387e6d 163
+src/pages/services/knowledge/components/tabs/SettingsTab.vue
+  h_01f763ff387e6d 401,443,501,535,539
+src/pages/services/knowledge/components/tabs/SourcesTab.vue
+  h_01f763ff387e6d 178
+src/pages/services/mcp/McpSection.vue
+  h_01f763ff387e6d 481
+src/pages/services/prompts/PromptTemplatesSection.vue
+  h_01f763ff387e6d 164,179,195,250,287
+src/pages/services/skills/SkillsSection.vue
+  h_01f763ff387e6d 209,233
+src/pages/services/software/SoftwareSection.vue
+  h_01f763ff387e6d 462,478,496
+src/pages/services/software/components/ClihubModal.vue
+  h_01f763ff387e6d 185,188,219,244,261,276,337
+src/pages/services/software/components/ConnectorPickerModal.vue
+  h_01f763ff387e6d 90,93,125,148
+src/pages/services/software/components/InstanceLogsModal.vue
+  h_01f763ff387e6d 56,59,87
+src/pages/services/software/components/ScanAppsModal.vue
+  h_01f763ff387e6d 163,166,192,203
+src/pages/services/software/components/SoftwareEditorModal.vue
+  h_01f763ff387e6d 198,201,240,252
+src/pages/services/software/components/SoftwareHelpModal.vue
+  h_01f763ff387e6d 91,94,125
+src/pages/services/software/components/SoftwareInstanceCard.vue
+  h_01f763ff387e6d 89,108,166,186
+src/pages/services/software/components/SoftwareInstancesPanel.vue
+  h_01f763ff387e6d 138
+src/pages/services/software/components/SoftwareLogsPanel.vue
+  h_01f763ff387e6d 42
+src/pages/services/software/components/SoftwarePagination.vue
+  h_01f763ff387e6d 68
+src/pages/services/wiki/WikiSection.vue
+  h_01f763ff387e6d 236,296,357
+src/pages/services/wiki/components/ChannelModelPicker.vue
+  h_01f763ff387e6d 208,212
+src/pages/services/wiki/components/CreateWikiProjectModal.vue
+  h_01f763ff387e6d 215,218,248,287,294,329
+src/pages/services/wiki/components/RebuildIndexConfirmDialog.vue
+  h_01f763ff387e6d 70,73,103,137
+src/pages/services/wiki/components/WikiExportDialog.vue
+  h_01f763ff387e6d 168,171,201,246,309
+src/pages/services/wiki/components/WikiGraphTab.vue
+  h_01f763ff387e6d 553
+src/pages/services/wiki/components/WikiImportDialog.vue
+  h_01f763ff387e6d 153,156,186,213,229,290
+src/pages/services/wiki/components/WikiOverview.vue
+  h_01f763ff387e6d 120,144
+src/pages/services/wiki/components/WikiPagesTab.vue
+  h_01f763ff387e6d 203,244,299
+src/pages/services/wiki/components/WikiProjectDetail.vue
+  h_01f763ff387e6d 294,378,406
+src/pages/services/wiki/components/WikiSearchTab.vue
+  h_01f763ff387e6d 150,164,182
+src/pages/services/wiki/components/WikiSettingsTab.vue
+  h_01f763ff387e6d 239,264,290,326
+src/pages/services/wiki/components/WikiSourcesTab.vue
+  h_01f763ff387e6d 384,420,456,586
+src/pages/services/wiki/components/WikiTagsBar.vue
+  h_01f763ff387e6d 71,154,156-157,160,164-165,168,172-173,176,180-181,184,188-189,192,196-197,200,204-205,208,212-213,216,219-226
+src/pages/settings/SettingsPage.vue
+  h_01f763ff387e6d 954-957,969,971,976,992,994,1245
+src/pages/usage/UsagePage.vue
+  h_01f763ff387e6d 747,750-751,757,762,786,838-839,842,883,920,947,967,994,1034,1053,1113,1135
+src/pages/usage/components/AppConfigPanel.vue
+  h_01f763ff387e6d 459,470,488
+src/styles/theme.scss
+  h_01f763ff387e6d 91-94,109-115
+web/src/pages/ChangePasswordPage.vue
+  h_01f763ff387e6d 79,98,121
+web/src/pages/LoginPage.vue
+  h_01f763ff387e6d 77,97,125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "339141f94cc9c2f22170ea8c61c81096b6383aaa",
+  "prompts": {},
+  "humans": {
+    "h_01f763ff387e6d": {
+      "author": "ssr <srshen@outlook.com>"
+    }
+  }
+}
