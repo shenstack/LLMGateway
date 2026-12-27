@@ -1,0 +1,30 @@
+src/pages/channels/ChannelsPage.vue
+  h_01f763ff387e6d 1-1423
+src/pages/channels/components/ChannelForm.vue
+  h_01f763ff387e6d 1-1603
+src/pages/channels/components/KeyStatusPill.vue
+  h_01f763ff387e6d 1-54
+src/pages/channels/components/channel-form/CurlImportPanel.vue
+  h_01f763ff387e6d 1-149
+src/pages/channels/components/channel-form/DraftTestModal.vue
+  h_01f763ff387e6d 1-298
+src/pages/channels/components/channel-form/KeyListSection.vue
+  h_01f763ff387e6d 1-411
+src/pages/channels/components/channel-form/ProviderDropdown.vue
+  h_01f763ff387e6d 1-270
+src/pages/channels/components/channel-form/RequestHeadersSection.vue
+  h_01f763ff387e6d 1-132
+src/pages/channels/components/channel-form/types.ts
+  h_01f763ff387e6d 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "22a54e0f4eb85ee616c3b5ccb4207cd885d73103",
+  "prompts": {},
+  "humans": {
+    "h_01f763ff387e6d": {
+      "author": "ssr <srshen@outlook.com>"
+    }
+  }
+}
