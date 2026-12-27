@@ -1,0 +1,14 @@
+src/pages/services/composables/useModuleWikiProgress.ts
+  h_01f763ff387e6d 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bb5b7066afb7b4c318eeb8105f8de5dc33fcf772",
+  "prompts": {},
+  "humans": {
+    "h_01f763ff387e6d": {
+      "author": "ssr <srshen@outlook.com>"
+    }
+  }
+}
