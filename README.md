@@ -607,9 +607,9 @@ curl http://127.0.0.1:8777/v1/messages \
 
 | 层 | 技术 | 版本 |
 |:---|:---|:---|
-| 前端 | React + TypeScript + Vite + Tailwind CSS + Zustand | 19 / 5.x / 7 / 4 / 5 |
+| 前端 | Vue 3 + TypeScript + Vite + Element Plus | 3.5 / 5.8 / 7 / 2.x |
 | 后端 | Rust + Tauri 2 + Axum + SQLite (sqlx) + Reqwest | Edition 2021 |
-| UI | shadcn/ui 风格 + Lucide Icons + React Router 7 | — |
+| UI | Element Plus + Lucide Icons + Vue Router 4 | — |
 | 知识库 | tree-sitter (7 语言) + HNSW + FTS5 + bincode | — |
 | Wiki | Markdown + frontmatter 解析 + wikilinks 图谱 + SQLite | — |
 | 打包 | Tauri bundler（.dmg / .msi / .deb / .AppImage） | 2.x |

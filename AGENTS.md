@@ -22,7 +22,7 @@
 
 | 层 | 技术 |
 |:---|:---|
-| 前端 | React 19 + TypeScript ~5.8 + Vite 7 + Tailwind CSS 4 + React Router 7（无独立状态/服务端数据库，组件内 useState/useEffect + 自封装 runtime 层） |
+| 前端 | Vue 3.5 + TypeScript ~5.8 + Vite 7 + Element Plus + vue-router 4（无独立状态库，组件内 ref/computed + 自封装 runtime 层） |
 | 后端 | Rust (edition 2021) + Tauri 2 + Axum 0.8 + sqlx 0.8 (SQLite) + reqwest 0.12 + tokio |
 | 知识库 | tree-sitter（7 种语言）+ HNSW + FTS5 + bincode + pdf-extract |
 | 包管理 | pnpm（workspace，含 `web/` 子包）+ cargo |
@@ -32,10 +32,10 @@
 
 ```
 ├── src/                      # 前端主源码（桌面端直接用，Web 面板复用）
-│   ├── pages/                # 9 个页面：Dashboard / Channels / AuthChannels / ApiKeys / Logs
-│   │                         #   / KnowledgeBase / Usage / Settings / AppConfig
+│   ├── pages/                # Vue 页面：dashboard / channels / auth-channels / api-keys / logs /
+│   │                         #   services（kb、wiki、mcp、skills、prompts、software）/ usage / settings
 │   ├── components/           # ChannelForm、MappingSection、auth/、channel-form/、layout/ 等
-│   ├── hooks/                # useModelMappings 等
+│   ├── composables/          # useModelMappings、useGlobalFroms 等
 │   ├── lib/                  # api.ts、runtime.ts（统一命令传输层，见下）、constants.ts
 │   └── types/                # TypeScript 类型定义
 ├── web/                      # Web 管理面板构建（pnpm 子包 waliapi-web）
@@ -89,7 +89,7 @@ pnpm install --frozen-lockfile
 pnpm tauri dev        # 等价于 ./start.sh（内容为 npm run tauri dev）
 ```
 
-前端构建（产物 `dist/`）：`pnpm build`（先 `tsc` 类型检查再 `vite build`）
+前端构建（产物 `dist/`）：`pnpm build`（先 `vue-tsc` 类型检查再 `vite build`）
 Web 面板构建（产物 `web/dist/`）：`pnpm --filter waliapi-web build`
 
 Rust 后端：
@@ -120,7 +120,7 @@ cd src-tauri && cargo test          # 必须在 src-tauri 目录下运行
 - 集成测试在 `src-tauri/tests/`（`channel_migration.rs`、`auth_repository.rs`、`request_log.rs`），以及 `src-tauri/src/` 下的 `auth_integration_tests.rs`、`rollout_integration_tests.rs`（`#[cfg(test)]` 编译）。
 - 大量模块内联单测（`protocol/`、`core/`、`auth_provider/` 等均有 `#[cfg(test)] mod tests`）。
 - 数据库测试用**内存 SQLite** + `sqlx::migrate!("./migrations")` 跑真实迁移 SQL，因此 cwd 必须是 `src-tauri/`。
-- 前端无测试框架，类型检查即 `pnpm build` 中的 `tsc`（`tsconfig.json` 开启 strict + noUnusedLocals + noUnusedParameters）。
+- 前端无测试框架，类型检查即 `pnpm build` 中的 `vue-tsc`（`tsconfig.json` 开启 strict + noUnusedLocals + noUnusedParameters）。
 - 代码风格：`cargo fmt` 格式化、`cargo clippy` 告警需保持为零（项目历史中有专门的告警清零提交）。
 
 ## 运行时架构
@@ -167,7 +167,7 @@ Docker 部署：`docker compose up -d --build`（多阶段构建，运行时非 
 
 - **注释与文档使用中文**（部分历史代码注释为英文，新代码跟随所在文件的主流语言）。
 - Rust：`anyhow` / `thiserror` 处理错误，`tracing` 记日志；异步运行时 tokio。
-- 前端：函数组件 + Hooks，组件内状态用 useState/useEffect（无 Zustand/TanStack——依赖已确认为死依赖并移除），样式用 Tailwind CSS 4（`@tailwindcss/vite` 插件），图标用 lucide-react。
+- 前端：Vue 3 `<script setup lang="ts">` 单文件组件 + composables（无全局状态库——Zustand/TanStack 已随 React 迁移移除），样式用 scoped SCSS + Element Plus 主题变量，图标用 lucide-vue-next。
 - 渠道相关改动常涉及多处的模型映射与 Key 选择逻辑（`core/proxy.rs` 与 `endpoint_executor/` 两条转发路径都要覆盖）。
 - 桌面端窗口配置中 `dragDropEnabled: false` 是有意为之（Tauri v2 会吞掉 HTML5 drop 事件），不要改回。
 - 仓库根目录的 `waliapi_build_complete_20260718.md`、`waliapi_usage_guide_20260718.md` 是早期搭建记录，内容可能过时，参考 `README.md` 和 `docs/` 下的设计文档为准。
