@@ -8,11 +8,11 @@ import hljs from "highlight.js";
  * - html=false（默认）：原始 HTML 按纯文本转义显示（react-markdown 默认行为，更新弹窗场景）；
  * - html=true：解析内嵌 HTML 后经 DOMPurify 白名单过滤（Wiki 场景，阻止 iframe/form/script 等进入 DOM）。
  */
-const md = new MarkdownIt({
+const md: InstanceType<typeof MarkdownIt> = new MarkdownIt({
   html: false,
   linkify: true,
   breaks: true,
-  highlight(code, lang) {
+  highlight(code: string, lang: string): string {
     const language = lang && hljs.getLanguage(lang) ? lang : undefined;
     if (language) {
       try {
@@ -25,6 +25,16 @@ const md = new MarkdownIt({
   },
 });
 
+// 链接统一新窗口打开：更新弹窗等场景的外链不应替换站内应用（DOMPurify 已放行 target/rel）
+const renderLinkOpen: NonNullable<typeof md.renderer.rules.link_open> =
+  md.renderer.rules.link_open ||
+  ((tokens, idx, options, _env, self) => self.renderToken(tokens, idx, options));
+md.renderer.rules.link_open = (tokens, idx, options, env, self) => {
+  tokens[idx].attrSet("target", "_blank");
+  tokens[idx].attrSet("rel", "noreferrer");
+  return renderLinkOpen(tokens, idx, options, env, self);
+};
+
 export function renderMarkdown(source: string, options?: { html?: boolean }): string {
   if (options?.html) md.set({ html: true });
   const rendered = md.render(source ?? "");
@@ -35,6 +45,6 @@ export function renderMarkdown(source: string, options?: { html?: boolean }): st
       "table","thead","tbody","tr","th","td","hr","br","strong","em","del","img","span","div","input","sup",
     ],
     ALLOWED_ATTR: ["href","src","alt","title","class","target","rel","align","type","checked","disabled","start"],
-    ALLOWED_PROTOCOLS: ["http", "https", "mailto"],
+    // 协议限制走 DOMPurify 默认 URI 白名单（http/https/mailto 等，javascript:/data: 已被拒绝）
   });
 }

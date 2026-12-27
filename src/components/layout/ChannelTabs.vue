@@ -1,6 +1,5 @@
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, ref, watch } from "vue";
-import { useRoute } from "vue-router";
+import { onMounted, ref, watch } from "vue";
 import { CircleDot, KeyRound } from "lucide-vue-next";
 import { authApi, channelApi } from "../../lib/api";
 
@@ -21,8 +20,6 @@ function refreshCounts() {
 
 onMounted(refreshCounts);
 watch(() => props.refreshKey, refreshCounts);
-
-const route = useRoute();
 </script>
 
 <template>

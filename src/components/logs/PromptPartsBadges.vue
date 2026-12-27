@@ -18,7 +18,7 @@ const props = defineProps<{
 const total = computed(() => props.parts.reduce((sum, p) => sum + p.tokens, 0));
 
 function pct(tokens: number): number {
-  return total > 0 ? Math.round((tokens / total) * 100) : 0;
+  return total.value > 0 ? Math.round((tokens / total.value) * 100) : 0;
 }
 </script>
 

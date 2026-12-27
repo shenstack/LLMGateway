@@ -2,7 +2,8 @@
 import { computed, toRef, watch } from "vue";
 import { Plus } from "lucide-vue-next";
 import MappingRow from "./channel-form/MappingRow.vue";
-import { useModelMappings, useGlobalFroms } from "../composables/useModelMappings";
+import { useModelMappings } from "../composables/useModelMappings";
+import { useGlobalFroms } from "../composables/useGlobalFroms";
 import { pairsToMapping, pairsToDisabled, type ModelMapping } from "../lib/modelMappings";
 
 /**

@@ -1,13 +1,13 @@
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, ref } from "vue";
+import { defineAsyncComponent, onBeforeUnmount, onMounted, ref } from "vue";
 import { settingsApi } from "./lib/api";
 import { isTauriRuntime } from "./lib/runtime";
 import { applyTheme } from "./lib/theme";
 import ErrorBoundary from "./components/ErrorBoundary.vue";
+import WebAdminGate from "./components/WebAdminGate.vue";
 import Layout from "./components/layout/Layout.vue";
 
-// UpdateChecker 组件在共享组件任务（Task 10）迁移完成后接入：
-// defineAsyncComponent(() => import("./components/UpdateChecker.vue"))
+const UpdateChecker = defineAsyncComponent(() => import("./components/UpdateChecker.vue"));
 const showUpdater = ref(false);
 const hasUpdate = ref(false);
 let updateTimer: ReturnType<typeof setTimeout> | undefined;
@@ -42,8 +42,15 @@ function onCheckUpdate(): void {
 
 <template>
   <ErrorBoundary>
-    <Layout :has-update="hasUpdate" @check-update="onCheckUpdate">
-      <router-view />
-    </Layout>
+    <WebAdminGate>
+      <Layout :has-update="hasUpdate" @check-update="onCheckUpdate">
+        <router-view />
+      </Layout>
+      <UpdateChecker
+        v-if="isTauriRuntime() && showUpdater"
+        @close="showUpdater = false"
+        @update-started="hasUpdate = false"
+      />
+    </WebAdminGate>
   </ErrorBoundary>
 </template>

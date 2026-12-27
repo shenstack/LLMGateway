@@ -10,6 +10,10 @@ onErrorCaptured((err) => {
   console.error("[ErrorBoundary]", err);
   return false; // 阻止继续向上传播
 });
+
+function reloadPage() {
+  window.location.reload();
+}
 </script>
 
 <template>
@@ -18,7 +22,7 @@ onErrorCaptured((err) => {
     <el-result icon="error" title="页面出现异常" :sub-title="message">
       <template #extra>
         <el-button type="primary" @click="crashed = false">重试渲染</el-button>
-        <el-button @click="location.reload()">刷新页面</el-button>
+        <el-button @click="reloadPage">刷新页面</el-button>
       </template>
     </el-result>
   </div>

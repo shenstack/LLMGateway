@@ -1,5 +1,4 @@
 import { createRouter, createWebHistory } from "vue-router";
-import Layout from "../components/layout/Layout.vue";
 
 /** 服务页六个子模块的路由段（与 React 版路由一一对应）。 */
 export const SERVICE_TABS = ["knowledge-base", "wiki", "mcp", "skills", "prompts", "software"] as const;
