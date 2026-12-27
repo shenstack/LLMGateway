@@ -1,0 +1,9 @@
+// Web 面板全局补充：登录页底色与卡片质感（桌面 theme.scss 已含主变量）
+.login-bg {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--app-bg);
+  transition: background-color 0.25s ease;
+}

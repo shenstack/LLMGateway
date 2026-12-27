@@ -1,0 +1,61 @@
+@use "sass:color";
+
+// 品牌色：与原侧边栏品牌蓝一致（rgba(47,111,237)）
+$brand: #2f6fed;
+
+// Element Plus 主色阶梯（light-N = 混入 N% 白；dark-2 = 混入 20% 黑）
+:root {
+  --el-color-primary: #{$brand};
+  --el-color-primary-light-3: #{color.mix(#ffffff, $brand, 30%)};
+  --el-color-primary-light-5: #{color.mix(#ffffff, $brand, 50%)};
+  --el-color-primary-light-7: #{color.mix(#ffffff, $brand, 70%)};
+  --el-color-primary-light-8: #{color.mix(#ffffff, $brand, 80%)};
+  --el-color-primary-light-9: #{color.mix(#ffffff, $brand, 90%)};
+  --el-color-primary-dark-2: #{color.mix(#000000, $brand, 20%)};
+
+  --el-border-radius-base: 8px;
+  --el-border-radius-small: 6px;
+  --el-border-radius-round: 999px;
+
+  // 全局字体与应用底色
+  --el-font-family: "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  --app-bg: #f3f6fb;
+  --app-surface: #ffffff;
+}
+
+// 暗色主题（html.dark 由 Element Plus dark css-vars 驱动，这里补品牌阶梯与应用底色）
+html.dark {
+  --el-color-primary-light-3: #{color.mix(#000000, $brand, 25%)};
+  --el-color-primary-light-5: #{color.mix(#000000, $brand, 45%)};
+  --el-color-primary-light-7: #{color.mix(#000000, $brand, 65%)};
+  --el-color-primary-light-8: #{color.mix(#000000, $brand, 75%)};
+  --el-color-primary-light-9: #{color.mix(#000000, $brand, 85%)};
+  --el-color-primary-dark-2: #{color.mix(#ffffff, $brand, 30%)};
+
+  --app-bg: #101418;
+  --app-surface: #161b22;
+}
+
+// 应用级通用布局工具类
+.page-shell {
+  padding: 20px 24px;
+  transition: background-color 0.25s ease;
+}
+
+.page-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 16px;
+  color: var(--el-text-color-primary);
+}
+
+// 元素显隐平滑过渡（配合 <Transition name="fade">）
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+  transform: translateY(4px);
+}
