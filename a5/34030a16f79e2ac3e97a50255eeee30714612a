@@ -1,0 +1,18 @@
+pnpm-lock.yaml
+  h_01f763ff387e6d 1660-1661,1742-1743,1793
+web/package.json
+  h_01f763ff387e6d 20
+web/tsconfig.json
+  h_01f763ff387e6d 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a534030a16f79e2ac3e97a50255eeee30714612a",
+  "prompts": {},
+  "humans": {
+    "h_01f763ff387e6d": {
+      "author": "ssr <srshen@outlook.com>"
+    }
+  }
+}
